@@ -11,47 +11,31 @@
     },
     "home": {
       "title": "Party. Go live.<br><em>Make friends.</em>",
-      "description": "Meet people through group video, live streams and voice chat rooms. Your next good conversation starts on TiLike.",
+      "description": "Meet new friends in voice rooms and join the conversation during live streams.",
       "scenes": [
         {
           "id": "voice",
           "title": "Chat in voice rooms",
-          "description": "Join rooms around your interests, listen, chat and meet new friends. Turn on your mic with ease, or start a private voice room with friends.",
+          "description": "Join group voice rooms and chat with friends around the world.",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "Interact with live streams",
-          "description": "Watch hosts sing, chat or show their talents. Join the conversation with live comments and show your support with virtual gifts.",
+          "title": "Live interaction",
+          "description": "Watch live streams and join real-time discussions with hosts and room members.",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
-          "id": "pk",
-          "title": "Live PK",
-          "description": "Cheer for your favorite hosts and join real-time matchups, bringing the audience into the live experience.",
-          "image": "social-scene-05.png",
-          "icon": "live",
-          "source": "印度-英文 4.png"
-        },
-        {
           "id": "games",
-          "title": "Chat and play mini-games",
-          "description": "Play casual mini-games with friends in voice rooms, giving every conversation more topics and ways to interact.",
+          "title": "Game parties",
+          "description": "Join a game party to chat and play board games with friends.",
           "image": "social-scene-03.png",
-          "icon": "people",
+          "icon": "gamepad",
           "source": "印度-英文 1.png"
-        },
-        {
-          "id": "creator",
-          "title": "Go live and express yourself",
-          "description": "Sing, chat, or share your interests and talents as you gradually build your own audience.",
-          "image": "social-scene-04.png",
-          "icon": "video",
-          "source": "印度-英文 5.png"
         }
       ],
       "downloadTitle": "Your next hello<br>is waiting.",
@@ -262,12 +246,12 @@
     },
     "home": {
       "title": "一起玩，开直播。<br><em>交个新朋友。</em>",
-      "description": "通过多人视频、精彩直播和语音聊天室，发现聊得来的人。在 TiLike，让下一次相遇从一句你好开始。",
+      "description": "通过语音房认识新朋友，观看直播并参与互动。",
       "scenes": [
         {
           "id": "voice",
           "title": "语音房畅聊",
-          "description": "加入兴趣房间，边听边聊、结识新朋友；轻松开麦，也可以和好友开私密语音房。",
+          "description": "加入群组语音房，和各地的朋友一起聊天。",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
@@ -275,34 +259,18 @@
         {
           "id": "live",
           "title": "直播互动",
-          "description": "看主播唱歌、聊天或展示才艺，实时评论互动，用虚拟礼物表达支持。",
+          "description": "观看直播，与主播和房间成员实时互动、参与讨论。",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
-          "id": "pk",
-          "title": "直播 PK",
-          "description": "为喜欢的主播助阵、参与实时对决，让观众也成为直播现场的一部分。",
-          "image": "social-scene-05.png",
-          "icon": "live",
-          "source": "印度-英文 4.png"
-        },
-        {
           "id": "games",
-          "title": "边聊边玩小游戏",
-          "description": "在语音房里和朋友一起玩轻量小游戏，让聊天有更多话题和互动。",
+          "title": "游戏派对",
+          "description": "加入游戏派对，和朋友边聊边玩桌游。",
           "image": "social-scene-03.png",
-          "icon": "people",
+          "icon": "gamepad",
           "source": "印度-英文 1.png"
-        },
-        {
-          "id": "creator",
-          "title": "开播展示自己",
-          "description": "唱歌、聊天、分享兴趣或才艺，逐步建立自己的观众圈。",
-          "image": "social-scene-04.png",
-          "icon": "video",
-          "source": "印度-英文 5.png"
         }
       ],
       "downloadTitle": "下一句你好，<br>正在等你。",
@@ -513,12 +481,12 @@
     },
     "home": {
       "title": "Pesta. Siaran live.<br><em>Temukan teman.</em>",
-      "description": "Kenali orang baru melalui video grup, siaran live, dan ruang obrolan suara. Percakapan seru berikutnya dimulai di TiLike.",
+      "description": "Kenali teman baru di ruang suara dan ikut mengobrol saat siaran langsung.",
       "scenes": [
         {
           "id": "voice",
-          "title": "Mengobrol di ruang suara",
-          "description": "Bergabunglah dengan ruang sesuai minat, dengarkan, mengobrol, dan temukan teman baru. Nyalakan mikrofon dengan mudah atau buat ruang suara pribadi bersama teman.",
+          "title": "Obrolan ruang suara",
+          "description": "Masuk ke ruang suara grup dan mengobrol dengan teman dari berbagai negara.",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
@@ -526,34 +494,18 @@
         {
           "id": "live",
           "title": "Interaksi siaran langsung",
-          "description": "Tonton host bernyanyi, mengobrol, atau menunjukkan bakat. Berinteraksi melalui komentar langsung dan berikan dukungan dengan hadiah virtual.",
+          "description": "Tonton siaran langsung dan ikut berdiskusi dengan host serta anggota ruang.",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
-          "id": "pk",
-          "title": "PK siaran langsung",
-          "description": "Dukung host favorit dan ikuti duel secara langsung, agar penonton menjadi bagian dari suasana siaran.",
-          "image": "social-scene-05.png",
-          "icon": "live",
-          "source": "印度-英文 4.png"
-        },
-        {
           "id": "games",
-          "title": "Mengobrol dan bermain mini-game",
-          "description": "Mainkan mini-game ringan bersama teman di ruang suara untuk menambah topik percakapan dan interaksi.",
+          "title": "Pesta gim",
+          "description": "Ikut pesta gim untuk mengobrol dan bermain permainan papan bersama teman.",
           "image": "social-scene-03.png",
-          "icon": "people",
+          "icon": "gamepad",
           "source": "印度-英文 1.png"
-        },
-        {
-          "id": "creator",
-          "title": "Siaran dan tampilkan dirimu",
-          "description": "Bernyanyi, mengobrol, berbagi minat atau bakat, dan bangun komunitas penontonmu secara bertahap.",
-          "image": "social-scene-04.png",
-          "icon": "video",
-          "source": "印度-英文 5.png"
         }
       ],
       "downloadTitle": "Sapaan berikutnya<br>menantimu.",
@@ -764,47 +716,31 @@
     },
     "home": {
       "title": "मिलें। लाइव आएँ।<br><em>नए दोस्त बनाएँ।</em>",
-      "description": "ग्रुप वीडियो, लाइव स्ट्रीम और वॉइस रूम में नए लोगों से जुड़ें। TiLike पर अगली अच्छी बातचीत एक हैलो से शुरू होती है।",
+      "description": "वॉइस रूम में नए दोस्तों से मिलें और लाइव स्ट्रीम के दौरान बातचीत में शामिल हों।",
       "scenes": [
         {
           "id": "voice",
           "title": "वॉइस रूम में बातें करें",
-          "description": "अपनी पसंद के रूम से जुड़ें, सुनें, बातें करें और नए दोस्त बनाएँ। माइक चालू करें या दोस्तों के साथ निजी वॉइस रूम बनाएँ।",
+          "description": "ग्रुप वॉइस रूम में शामिल हों और दुनिया भर के दोस्तों से बात करें।",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "लाइव में जुड़ें",
-          "description": "होस्ट को गाते, बातें करते या अपनी प्रतिभा दिखाते देखें। कमेंट करें और वर्चुअल गिफ़्ट से अपना समर्थन जताएँ।",
+          "title": "लाइव बातचीत",
+          "description": "लाइव स्ट्रीम देखें और होस्ट व रूम के सदस्यों से उसी समय बातचीत करें।",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
-          "id": "pk",
-          "title": "लाइव PK",
-          "description": "अपने पसंदीदा होस्ट का हौसला बढ़ाएँ और रियल-टाइम मुकाबले में शामिल होकर लाइव का हिस्सा बनें।",
-          "image": "social-scene-05.png",
-          "icon": "live",
-          "source": "印度-英文 4.png"
-        },
-        {
           "id": "games",
-          "title": "बातें भी, गेम भी",
-          "description": "वॉइस रूम में दोस्तों के साथ छोटे मज़ेदार गेम खेलें और बातचीत को नए विषय और नए रंग दें।",
+          "title": "गेम पार्टी",
+          "description": "गेम पार्टी में शामिल हों और दोस्तों के साथ बातें करते हुए बोर्ड गेम खेलें।",
           "image": "social-scene-03.png",
-          "icon": "people",
+          "icon": "gamepad",
           "source": "印度-英文 1.png"
-        },
-        {
-          "id": "creator",
-          "title": "लाइव आएँ, खुद को दिखाएँ",
-          "description": "गाएँ, बातें करें या अपने शौक और हुनर साझा करें। धीरे-धीरे अपने दर्शकों का समुदाय बनाएँ।",
-          "image": "social-scene-04.png",
-          "icon": "video",
-          "source": "印度-英文 5.png"
         }
       ],
       "downloadTitle": "अगली मुलाकात<br>आपका इंतज़ार कर रही है।",

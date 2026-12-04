@@ -1,5 +1,6 @@
 """Build TiLike from the pinned v19 template; no external project dependency."""
 from pathlib import Path
+import sys
 import base64,copy,hashlib,html,json,re,shutil,runpy
 from PIL import Image
 root=Path(__file__).resolve().parent
@@ -17,8 +18,13 @@ def rebrand(s):
  return s.replace('Ola Party','TiLike').replace('OlaParty','TiLike').replace('olapartyservice@gmail.com',config['links']['email']).replace('HAGO SINGAPORE PTE. LTD.',config['entity']).replace('30 PASIR PANJANG ROAD #15-31A MAPLETREE BUSINESS CITY SINGAPORE 117440',config['address']).replace('ola-preview-','tilike-preview-')
 reference,_,_=js_object(source,'CONTENT')
 content=copy.deepcopy(product_copy)
+scene_ids=[scene['id'] for scene in content['en']['home']['scenes']]
+slot_numbers={scene['id']:i for i,scene in enumerate(reference['en']['home']['scenes'],1)}
 for lang,t in content.items():
- for i,scene in enumerate(t['home']['scenes']):scene['source']=f'placeholder-scene-{i+1}.svg'
+ for scene in t['home']['scenes']:
+  scene['source']=f"placeholder-scene-{slot_numbers[scene['id']]}.svg"
+ reference[lang]['home']['description']=t['home']['description']
+ reference[lang]['home']['scenes']=copy.deepcopy(t['home']['scenes'])
 page=replace_object(source,'CONTENT',content);page=rebrand(page)
 page=replace_object(page,'LINKS',config['links'])
 policies={}
@@ -45,7 +51,8 @@ def placeholder(name,w,h,label):
  text=f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><rect width="{w}" height="{h}" fill="#e4f7ee"/><g fill="none" stroke="#c9e9d9" stroke-width="2"><rect x="{w*.12}" y="{h*.12}" width="{w*.76}" height="{h*.76}" rx="24"/><circle cx="{w*.44}" cy="{h*.44}" r="{min(w,h)*.045}"/><circle cx="{w*.56}" cy="{h*.44}" r="{min(w,h)*.045}"/></g><text x="50%" y="54%" text-anchor="middle" fill="#477566" font-family="Arial,Microsoft YaHei,sans-serif" font-size="{min(w,h)*.033}">{html.escape(label)}</text><text x="50%" y="60%" text-anchor="middle" fill="#668d7e" font-family="Arial,sans-serif" font-size="{min(w,h)*.024}">{w} × {h} · TiLike</text></svg>'''
  (assets/name).write_text(text,'utf-8');return 'assets/'+name
 slots=[]
-for i,s in enumerate(reference['en']['home']['scenes'],1):
+for s in content['en']['home']['scenes']:
+ i=slot_numbers[s['id']]
  name=f'placeholder-scene-{i}.svg';asset_map[s['image']]=placeholder(name,720,1280,'功能素材待替换 / Feature media pending');slots.append({'slot':s['id'],'file':name,'canvas':[720,1280]})
 asset_map['p1_youngs-38ed979a0c.png']=placeholder('placeholder-about.svg',822,756,'介绍素材待替换 / About media pending')
 placeholder('placeholder-hero-desktop.svg',1600,900,'首屏素材待替换 / Hero media pending')
@@ -59,6 +66,19 @@ poster='''function heroVideoPlaceholder(){return `<div class="hero-media-video">
 '''
 page=re.sub(r'function heroVideoPlaceholder\(\)\{.*?\n(?=function homePage)',lambda _:poster,page,flags=re.S)
 page=re.sub(r'const HERO_MEDIA=\{[^\n]*\};','const HERO_MEDIA={};',page)
+# Remove timer-driven scene changes while retaining the manual navigation.
+start=page.index('function clearHomeAdvance()')
+end=page.index('function setHomeSlide(',start)
+page=page[:start]+page[end:]
+page=re.sub(r'^const AUTO_ADVANCE_PAUSED=.*\n','',page,flags=re.M)
+page=page.replace('let autoNextTimer=null,homeVideoLapComplete=false;\n','')
+page=re.sub(r'^.*addEventListener\([^\n]+,scheduleHomeAdvance.*\n','',page,flags=re.M)
+page=page.replace("document.addEventListener('touchstart',event=>{if(event.target.closest?.('.home-stage'))clearHomeAdvance();},{passive:true});\n",'')
+page=page.replace("onLoop:()=>{if(activePage==='home'&&homeSlide===0&&!homeVideoLapComplete){homeVideoLapComplete=true;scheduleHomeAdvance();}},",'')
+page=page.replace('  clearHomeAdvance();homeVideoLapComplete=false;\n','')
+for statement in ('clearHomeAdvance();','scheduleHomeAdvance();','homeVideoLapComplete=false;'):
+ page=page.replace(statement,'')
+assert not re.search(r'autoNextTimer|homeVideoLapComplete|scheduleHomeAdvance|AUTO_ADVANCE_PAUSED|clearHomeAdvance',page)
 page=page.replace("if(action==='preview-download'){toast(downloadCopy().note);return;}","if(action==='preview-download'){const destination=LINKS[event.target.closest('[data-channel]').dataset.channel];if(destination){window.location.assign(destination);}else{toast(downloadCopy().note);}return;}")
 pending="""
 document.addEventListener('click',event=>{const a=event.target.closest('a');if(a&&a.getAttribute('href')===''){event.preventDefault();toast(({zh:'TiLike 网页充值地址待配置，本评审版尚未接通支付服务。',en:'TiLike web recharge is not configured. No payment service is connected.',hi:'TiLike वेब रिचार्ज कॉन्फ़िगर नहीं है। भुगतान सेवा कनेक्ट नहीं है।',id:'Isi ulang web TiLike belum dikonfigurasi. Layanan pembayaran belum terhubung.'})[lang]);}});
@@ -66,6 +86,14 @@ document.addEventListener('click',event=>{const a=event.target.closest('a');if(a
 slot_reference=json.dumps(reference,ensure_ascii=False).replace('Ola Party','TiLike Go')
 slot_script='const ALIGN_REFERENCE='+rebrand(slot_reference)+';\n'+(root/'alignment-slots.js').read_text('utf-8')
 page=page.replace('\nrender();\n})();',pending+'\n'+slot_script+'\nrender();\n})();')
+help_navigation=(root/'brand/help-navigation.js').read_text('utf-8')
+start=page.index('function helpPage(')
+end=page.index('function renderFaq(',start)
+page=page[:start]+help_navigation+page[end:]
+page=page.replace('helpCategory=category.dataset.category;',
+                  'activeHelpTab=category.dataset.category;helpCategory=HELP_TABS.find(([key])=>key===activeHelpTab)[1];')
+gamepad='<path d="M7.5 7h9a4 4 0 0 1 3.8 2.7l1.2 3.5a2.7 2.7 0 0 1-4.5 2.8l-2-2H9l-2 2a2.7 2.7 0 0 1-4.5-2.8l1.2-3.5A4 4 0 0 1 7.5 7Z"/><path d="M8 9.5v4m-2-2h4m5.5-.5h.01m2 1.5h.01"/>'
+page=page.replace('const icons={\n','const icons={\ngamepad:'+json.dumps(gamepad)+',\n',1)
 page=paint['paint_styles'](page)
 page=re.sub(r'function sceneBackground\(\)\{[^\n]*',lambda _:paint['SCENE'],page)
 page=page.replace('name="theme-color" content="#146d58"','name="theme-color" content="#007b64"')
@@ -77,8 +105,18 @@ assert [paint['TOKEN'].sub('<color>',x) for x in re.findall(r'<style[^>]*>(.*?)<
 assert [s['id'] for s in content['en']['home']['scenes']]==[s['id'] for s in reference['en']['home']['scenes']]
 assert not re.search(r'Ola Party|Infriends|olaparty\.com|com.live.party|HAGO SINGAPORE|PASIR PANJANG',page,re.I)
 (out/'index.html').write_text(page,'utf-8');(out/'.nojekyll').touch()
+if '--standalone' in sys.argv:
+ asset_pattern=re.compile(r'assets/[\w.-]+\.(?:png|svg|ttf)\b')
+ mime_types={'.png':'image/png','.svg':'image/svg+xml','.ttf':'font/ttf'}
+ embedded={}
+ for uri in sorted(set(asset_pattern.findall(page))):
+  file=out/uri
+  data=base64.b64encode(file.read_bytes()).decode('ascii')
+  embedded[uri]=f'data:{mime_types[file.suffix]};base64,{data}'
+ standalone=asset_pattern.sub(lambda match:embedded[match[0]],page)
+ (root/'TiLike-本地-更改顶部导航项.html').write_text(standalone,'utf-8')
 (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n','utf-8')
 (root/'tests/check-script.js').write_text('\n'.join(re.findall(r'<script[^>]*>(.*?)</script>',page,re.S)),'utf-8')
 (root/'placeholder-slots.json').write_text(json.dumps({'heroDesktop':{'file':'placeholder-hero-desktop.svg','canvas':[1600,900]},'heroMobile':{'file':'placeholder-hero-mobile.svg','canvas':[900,1600]},'scenes':slots},ensure_ascii=False,indent=2),'utf-8')
 (root/'alignment-reference.json').write_text(json.dumps({'version':19,'commit':'f8026d91802eb907a54d9f84c349aa306ef098cd','source_sha256':hashlib.sha256((root/'baseline/index.html').read_bytes()).hexdigest(),'css_layout_unchanged':True,'scene_ids':[s['id'] for s in reference['en']['home']['scenes']]},indent=2),'utf-8')
-print('TiLike built: v19 layout declarations unchanged, 5 scene slots, 4 languages, verified official policies, all display media placeholders.')
+print(f'TiLike built: v19 layout, {len(scene_ids)} scenes, 4 languages, verified official policies and display placeholders.')

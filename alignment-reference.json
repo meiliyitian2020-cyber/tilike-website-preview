@@ -6,8 +6,6 @@
   "scene_ids": [
     "voice",
     "live",
-    "pk",
-    "games",
-    "creator"
+    "games"
   ]
 }

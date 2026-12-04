@@ -14,15 +14,19 @@ assert re.search(r'const DOWNLOAD_CHANNELS=.*?;',page)[0]==re.search(r'const DOW
 assert list(obj(page,'CONTENT'))==list(obj(baseline,'CONTENT'))
 for lang,c in obj(page,'CONTENT').items():
  assert [s['id'] for s in c['home']['scenes']]==expected['scene_ids']
- assert len(c['home']['scenes'])==5
+ assert expected['scene_ids']==['voice','live','games']
+ assert [s['icon'] for s in c['home']['scenes']]==['voice','live','gamepad']
  assert all(s['image'].startswith('placeholder-') for s in c['home']['scenes'])
- # Latest confirmed direction: all display copy is the v19 master, name replaced.
+ # The store-verified homepage updates only the introduction and feature scenes.
  master=json.loads(json.dumps(obj(baseline,'CONTENT')[lang],ensure_ascii=False).replace('Ola Party','TiLike').replace('OlaParty','TiLike').replace('olapartyservice@gmail.com','tilikecs@gmail.com'))
  current=json.loads(json.dumps(c))
  for collection in [master,current]:
-  for scene in collection['home']['scenes']:
-   scene.pop('image',None);scene.pop('source',None)
+  collection['home'].pop('scenes')
+  collection['home'].pop('description')
  assert current==master,lang+' display copy diverged from v19'
+assert [tab[0] for tab in obj(page,'HELP_TABS')]==['all','account','login','payment','safety']
+assert obj(page,'HELP_TAB_LABELS')['zh']==['全部问题','账号','登录','钱包功能','举报']
+assert 'scheduleHomeAdvance' not in page
 assert not re.search(r'Ola Party|Infriends|olaparty\.com|com.live.party|HAGO SINGAPORE|PASIR PANJANG',page,re.I)
 assets=obj(page,'ASSETS')
 for uri in assets.values():assert (root/'dist'/uri).is_file(),uri
@@ -32,4 +36,4 @@ assert not re.search(r'<script[^>]+src=["\']https?://',page)
 assert obj(page,'LINKS')['google'].endswith('id=com.party.tilive')
 assert not obj(page,'LINKS')['recharge']
 assert all('TiLike' in obj(page,'POLICIES')[k] or 'Tilike' in obj(page,'POLICIES')[k] for k in ['terms','privacy','children'])
-print('PASS: pinned baseline; event/channel IDs and order; four languages; five placeholder scenes; local assets; clean active brand; own policies and Google Play destination.')
+print('PASS: pinned baseline, four languages, three feature scenes, updated help tabs, manual scrolling and valid local assets.')

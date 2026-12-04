@@ -14,12 +14,14 @@ python -m http.server 4318 --directory dist
 
 访问 `http://127.0.0.1:4318/?lang=zh`。也可直接打开 `dist/index.html`。`python package-offline.py` 生成独立离线包，解压后打开 `index.html`。
 
+运行 `python build-aligned.py --standalone` 可以重新生成 `TiLike-本地-更改顶部导航项.html`。可单独复制并双击打开，字体、标识、占位图和脚本均已内嵌。商店和官方协议外链需联网。首页场景由访客手动切换。
+
 ## 可修改配置
 
 - `brand-config.json`：本产品主体、地址、邮箱、目的链接、品牌色参考。
 - `product-copy.json`：四种语言的全部展示文案，逐项复制 Ola 第 19 版，只替换产品名及邮箱。`verify.py` 强制验证与母版一致。
 - `brand-paint.py`：实际使用的全站颜色映射及非布局装饰。
-- `placeholder-slots.json`：首屏及五场景资源槽位。首屏桌面 1600×900、手机 900×1600，场景 720×1280。
+- `placeholder-slots.json`：首屏及三个场景资源槽位。首屏桌面 1600×900、手机 900×1600，场景 720×1280。
 - `brand/`：真实横版深浅 Logo、经官方页面核验的 icon。保持等比，未重画品牌。
 - `sources/*-policy.json`：从 TiLike 官方页面所用公开 API 读取的正式协议原文。正文保留英文及原有拼写。
 - `alignment-slots.js`：以母版原文槽位预留高度，控制翻译和事实信息长度，不改 CSS 功能盒子。隐藏测量文字中的 TiLike Go 只是母版宽度测量文本，不是产品名称，也不会呈现在页面中。
@@ -28,7 +30,7 @@ python -m http.server 4318 --directory dist
 
 ## 功能边界
 
-保留全部路由、场景 ID（`voice/live/pk/games/creator`）、`data-action/data-channel/data-slide` 与渠道顺序。功能标题、说明和导航文字同样按最新确认直接复用母版，不再应用此前的产品能力提炼文案。
+保留全部路由、场景 ID（`voice/live/games`）、`data-action/data-channel/data-slide` 与渠道顺序。首页介绍和三个功能场景依据 TiLike 官方 Google Play 商店资料更新。帮助页保留最新的五个分类入口，右侧 FAQ 沿用现有内容。
 
 Google Play 为已核实渠道；其余下载地址及网页充值未知，入口原位保留并反馈。表单只校验，不发送；Cookie 偏好保存在当前浏览器；无生产统计上报。正式缺失项及事实差异见 `SOURCES-AND-PENDING.md`。
 
