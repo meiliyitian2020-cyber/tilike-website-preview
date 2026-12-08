@@ -10,40 +10,40 @@
       "download": "Get the app"
     },
     "home": {
-      "title": "Hang out. Go live.<br><em>Find new friends.</em>",
-      "description": "Get to know new people in voice rooms, or join the chat during a live stream.",
+      "title": "Party. Go live.<br><em>Make friends.</em>",
+      "description": "Meet new friends in voice rooms and join the conversation during live streams.",
       "scenes": [
         {
           "id": "voice",
-          "title": "Talk in voice rooms",
-          "description": "Drop into a group voice room and talk with friends from around the world.",
+          "title": "Chat in voice rooms",
+          "description": "Join group voice rooms and chat with friends around the world.",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "Join the live chat",
-          "description": "Tune in and talk with hosts and others in the room as the live stream happens.",
+          "title": "Live interaction",
+          "description": "Watch live streams and join real-time discussions with hosts and room members.",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
           "id": "games",
-          "title": "Play at a game party",
-          "description": "At a game party, pull up a seat for board games and a chat with friends.",
+          "title": "Game parties",
+          "description": "Join a game party to chat and play board games with friends.",
           "image": "social-scene-03.png",
           "icon": "gamepad",
           "source": "印度-英文 1.png"
         }
       ],
-      "downloadTitle": "Someone new<br>to say hello to.",
-      "downloadText": "Download TiLike and bring the party along."
+      "downloadTitle": "There’s a hello<br>waiting for you.",
+      "downloadText": "Take the party with you. Download TiLike."
     },
     "footer": {
-      "tagline": "Get together, catch a live stream and make friends.<br>One more chance to connect each day.",
-      "explore": "Find your way",
+      "tagline": "Hang out, watch live and make friends.<br>Get a little closer each day.",
+      "explore": "Explore",
       "support": "Support",
       "rules": "Safety & rules",
       "terms": "Terms of Service",
@@ -57,181 +57,181 @@
       "copyright": "© 2026 TiLike. All rights reserved."
     },
     "about": {
-      "eyebrow": "A place to socialize live",
-      "title": "Find more ways to meet.<br>Share more good moments.",
-      "intro": "On TiLike, group video, live streams and voice chat give people more ways to spend time and have fun together.",
+      "eyebrow": "A social live-streaming platform",
+      "title": "Find more ways to meet.<br>Share more smiles.",
+      "intro": "TiLike brings group video, live streams and voice chat together, giving people more ways to interact and have fun.",
       "heading": "Say hello<br>to a wider world.",
       "paragraphs": [
-        "TiLike started with a technology company in Singapore. We aim to make content and apps more engaging for young people worldwide and improve how they get together and have fun.",
-        "We believe apps like TiLike can open up people’s worlds, give them room to show who they are, and help them form new friendships."
+        "TiLike was founded by a technology company in Singapore. Our goal is to create more interesting content and apps for young users around the world, and improve the ways people interact and have fun.",
+        "We believe products like TiLike can give people a wider world, more opportunities to express themselves, and new ways to make friends."
       ],
       "values": [
         [
-          "Find people to talk to",
-          "Meet people across the world over group video and voice chat."
+          "Find people you click with",
+          "Meet people around the world over group video or voice chat."
         ],
         [
-          "Show your own style",
-          "Tune in to live streams or use your own live show to let your personality come through."
+          "Show what makes you you",
+          "Watch live streams or go live to show your style."
         ],
         [
-          "Keep it respectful",
-          "Check the safety information and community rules, and see where to get help."
+          "Treat each other with respect",
+          "See the safety info, community rules and where to get help."
         ]
       ]
     },
     "help": {
-      "eyebrow": "Help when you need it",
-      "title": "Get a little help.<br>Then get back to the fun.",
-      "intro": "Look up common questions about accounts, downloads, recharge and safe use.",
-      "placeholder": "Search by topic, such as recharge or account",
-      "all": "Browse all questions",
-      "account": "Account help",
+      "eyebrow": "We’re here to help",
+      "title": "A little help.<br>Back to the party.",
+      "intro": "Find answers about your account, downloads, recharge and staying safe.",
+      "placeholder": "Search questions, e.g. recharge or account",
+      "all": "All questions",
+      "account": "Account & access",
       "payment": "Recharge",
-      "safety": "Staying safe and reporting",
-      "download": "Downloads and site language",
+      "safety": "Safety & reporting",
+      "download": "Download & language",
       "count": "questions",
-      "none": "Nothing matched your search. Try a different term or reach out to support.",
-      "more": "Haven’t found your answer?",
-      "moreText": "Describe what happened so we can understand what you need.",
-      "contact": "Ask the support team",
+      "none": "No matching questions. Try another word or contact support.",
+      "more": "Still need a hand?",
+      "moreText": "Tell us what happened so we can understand your question.",
+      "contact": "Contact support",
       "preparation": {
-        "title": "What to have ready for support",
+        "title": "Before you contact support",
         "all": [
-          "Pick the category closest to your question.",
-          "Have your TiLike ID and a short explanation ready."
+          "Choose the question category that best matches your issue.",
+          "Prepare your TiLike ID and a brief description."
         ],
         "account": [
-          "Note your TiLike ID, how you usually sign in, and when the issue began.",
-          "If your account is suspended, include the notice. Keep passwords and verification codes private."
+          "Your TiLike ID, usual sign-in method, and when the problem started.",
+          "For a suspended account, include the restriction notice. Do not share passwords or verification codes."
         ],
         "payment": [
-          "Note the account ID, transaction reference, time, amount and payment channel.",
-          "Share a receipt with sensitive details covered. Don’t pay again to check what went wrong."
+          "Account ID, transaction reference, time, amount and payment channel.",
+          "Attach a receipt with sensitive payment details hidden. Do not repeat a payment just to troubleshoot."
         ],
         "safety": [
-          "Have the relevant account or room ID, time and a short account of what happened.",
-          "Save any useful evidence and leave out personal details that aren’t needed."
+          "The relevant account or room ID, time and a brief description.",
+          "Keep relevant evidence. Avoid including unnecessary personal information."
         ],
         "download": [
-          "Note your device model, operating system and the download channel you picked.",
-          "Explain the error and add a screenshot if you have one."
+          "Your device model, operating system and chosen download channel.",
+          "Describe the error and include a screenshot if available."
         ]
       }
     },
     "faqs": [
       [
         "account",
-        "What should I do if I have trouble signing in?",
-        "Try the sign-in method you used before. If you’re still stuck, tell support what happened and share your device type and TiLike ID if you have it. Keep passwords and verification codes private."
+        "How can I get help signing in?",
+        "Check that you are using the same sign-in method as before. If you still need help, contact support with your TiLike ID if available, your device type, and a description of the issue. Never share your password or a verification code."
       ],
       [
         "account",
-        "How can I get help getting back into my account?",
-        "Have your account ID and usual sign-in method ready, and tell support when you first lost access. They’ll explain the recovery steps available to you. Recovery requires verification."
+        "What can I do if I cannot access my account?",
+        "Collect your account ID and the sign-in method you normally use. Contact support and describe when the issue started. Support will advise on the available recovery steps; account recovery is subject to verification."
       ],
       [
         "account",
-        "Who can I ask about a restriction on my account?",
-        "Give support your account ID and the notice you received. Describe the issue so it can be reviewed. Reinstatement and review times aren’t guaranteed."
+        "Where can I ask about a suspended account?",
+        "Contact support with your account ID and the notice you received. Explain the issue clearly so it can be reviewed. This FAQ does not promise account reinstatement or a review time."
       ],
       [
         "payment",
-        "My recharge hasn’t shown up. What should I check?",
-        "Check the order status and the account you added funds to. Save the transaction reference, time, amount and a screenshot with sensitive payment details covered. If it’s still missing, contact support. Don’t pay again to test it."
+        "What if a recharge has not appeared?",
+        "Check your order status and confirm which account you recharged. Keep the transaction reference, time, amount and a screenshot with sensitive payment details hidden. Contact support if the issue remains. Avoid making another payment just to troubleshoot."
       ],
       [
         "payment",
-        "How do I look up the details of a payment?",
-        "Look in the receipt or history for the payment channel you used. Keep the reference number and the TiLike account ID you recharged. Leave out your full card details."
+        "Where can I find my transaction information?",
+        "Check the receipt or transaction history for the payment channel you used. Keep the reference number and the TiLike account ID related to the recharge. Do not send your full card details."
       ],
       [
         "safety",
-        "What’s the best way to report inappropriate behavior?",
-        "Report it in the app when that option is available, or reach out to support. Provide the account or room ID, a short description and relevant evidence. Leave out anyone else’s private details unless needed."
+        "How can I report inappropriate behavior?",
+        "Use an in-app report option where available, or contact support. Include the account or room ID, a brief description, and relevant evidence. Avoid sharing another person’s private information unnecessarily."
       ],
       [
         "safety",
-        "What can I do to keep my account safe?",
-        "Don’t share your password or verification codes. Treat unofficial recharge offers, suspicious links and requests for login details with care. Stick to official download and support channels."
+        "How can I protect my account?",
+        "Keep your password and verification codes private. Be cautious about unofficial recharge offers, links or anyone asking for your login information. Use the official download and support channels."
       ],
       [
         "download",
-        "How do I download TiLike?",
-        "Choose Google Play to open the official TiLike listing. The App Store and Android APK choices are shown for review and do not have active destinations yet."
+        "Where can I download TiLike?",
+        "Use the App Store, Google Play or Android APK links on this website. The current review version shows the channel choices without opening download destinations."
       ],
       [
         "download",
-        "Where can I switch the website language?",
-        "Pick a language from the selector at the top of the site. To change the app’s language, use the app’s own settings."
+        "How do I change the website language?",
+        "Use the language selector in the top navigation. Choose the website language from the menu. The language of the app is managed separately."
       ]
     ],
     "safety": {
-      "eyebrow": "Room for respectful conversations",
-      "title": "Enjoy being together.<br>Do your part.",
-      "intro": "See how TiLike handles privacy and community conduct, and where you can find help.",
-      "heading": "Read the rules.<br>Take care of one another.",
-      "description": "Find privacy information, platform terms, community rules and ways to speak up when something concerns you.",
-      "current": "Published policy",
-      "draft": "Awaiting review"
+      "eyebrow": "A more respectful place to connect",
+      "title": "Good company.<br>Shared responsibility.",
+      "intro": "Find information about privacy, community conduct and getting help on TiLike.",
+      "heading": "Know the rules.<br>Look out for each other.",
+      "description": "Keep the information you need within reach: from your privacy and platform terms to community conduct and ways to raise a concern.",
+      "current": "Current policy",
+      "draft": "For review"
     },
     "policyDescriptions": {
-      "terms": "The rules you agree to when you use TiLike.",
-      "privacy": "See how the platform uses and manages information.",
-      "children": "How children’s safety and privacy are protected.",
-      "bullying": "A proposed page for guidance on dealing with bullying.",
-      "cookies": "A proposed guide to cookies and how to manage preferences.",
-      "community": "Proposed guidance on how to take part respectfully.",
-      "law": "A proposed route for submitting authorized legal requests."
+      "terms": "The terms that apply to using TiLike.",
+      "privacy": "How information is handled on the platform.",
+      "children": "Information about protecting children’s safety and privacy.",
+      "bullying": "A proposed home for anti-bullying guidance.",
+      "cookies": "A proposed explanation of cookies and preference controls.",
+      "community": "A proposed guide to respectful participation.",
+      "law": "A proposed entry point for authorized legal requests."
     },
     "contact": {
-      "eyebrow": "A place to reach us",
-      "title": "Say hello.<br>Let’s talk.",
-      "intro": "Looking for help or want to tell us something? Pick the way to reach us that fits.",
-      "supportTitle": "Got a question about TiLike?",
-      "supportText": "Start in the help center for questions about account access, recharge and safety.",
-      "supportAction": "Find answers in the help center",
-      "businessTitle": "Thinking of working together?",
-      "businessText": "Use the form below for partnership ideas, creator questions or other inquiries.",
-      "formTitle": "Tell us what you need",
-      "formIntro": "Use this preview to check the fields and steps. It won’t send a message.",
+      "eyebrow": "Let’s get in touch",
+      "title": "Good conversations<br>start with hello.",
+      "intro": "Need a hand, or have something to share? Choose the right way to reach us.",
+      "supportTitle": "Need help with TiLike?",
+      "supportText": "Find guidance on account access, recharge and safety in the help center.",
+      "supportAction": "Visit the help center",
+      "businessTitle": "Have a partnership in mind?",
+      "businessText": "Contact us about business collaboration, creators and general inquiries using the form below.",
+      "formTitle": "Send an inquiry",
+      "formIntro": "Preview form: review the fields and flow. No message will be sent.",
       "name": "Your name",
       "email": "Email address",
-      "topic": "Choose a topic",
+      "topic": "What’s this about?",
       "topics": [
         "Account & support",
         "Business collaboration",
         "Creator inquiry",
         "Other"
       ],
-      "message": "Describe your question",
-      "placeholder": "Tell us what we need to understand your question. Leave out passwords, verification codes and full payment details.",
-      "consent": "I’ve read the Privacy Policy and understand this form is for preview.",
-      "submit": "Try submitting",
-      "success": "The form checks are complete. This was a preview, so no message went out.",
-      "again": "Ask another question"
+      "message": "Tell us a little more",
+      "placeholder": "Include the details that help explain your question. Do not include passwords, verification codes or full payment details.",
+      "consent": "I have read the Privacy Policy and understand that this is a preview form.",
+      "submit": "Preview submission",
+      "success": "The form passed validation. This is a preview; no message has been sent.",
+      "again": "Start another inquiry"
     },
     "policy": {
-      "source": "TiLike’s published policy",
-      "sourceNote": "You can read this policy in English here. Use the official link to see the latest published version.",
-      "official": "Read the policy on the official site",
-      "draftLabel": "Outline for review",
-      "draftNote": "This outline is for product review and has yet to become a published policy. The final wording and procedures need to be provided and approved before launch.",
-      "outline": "What still needs confirmation",
-      "back": "Return to safety & rules"
+      "source": "Existing TiLike policy",
+      "sourceNote": "This policy is currently provided in English. Follow the official policy link for the latest published version.",
+      "official": "Open the current official policy",
+      "draftLabel": "Proposed content outline",
+      "draftNote": "This page is a structure for product review, not a published policy. Final policy content and process must be supplied and approved before launch.",
+      "outline": "Content to confirm",
+      "back": "Back to safety & rules"
     },
     "cookie": {
-      "title": "Set your cookie preferences",
-      "intro": "Set your preferences for this preview. This version doesn’t use analytics or ad tracking.",
+      "title": "Your cookie preferences",
+      "intro": "Choose your preferences for this preview. It contains no analytics or advertising trackers.",
       "essential": "Essential preferences",
-      "essentialText": "Keeps your selected language and choices on hand.",
-      "always": "Available at all times",
+      "essentialText": "Remember the language and the preferences you choose.",
+      "always": "Always available",
       "analytics": "Optional analytics",
-      "analyticsText": "Try the control for future analytics. It isn’t linked to an analytics service.",
+      "analyticsText": "An example control for future measurement. No analytics service is connected.",
       "save": "Save preferences",
       "reject": "Essential only",
-      "note": "Your choices stay in this browser if local storage is available. The final cookie categories and consent requirements still need to be confirmed.",
-      "saved": "Your choices are saved for this preview."
+      "note": "Preferences stay in this browser where local storage is available. Final cookie categories and consent requirements need confirmation.",
+      "saved": "Your preview preferences have been saved."
     }
   },
   "zh": {
@@ -245,40 +245,40 @@
       "download": "下载应用"
     },
     "home": {
-      "title": "来相聚，来开播。<br><em>认识新朋友。</em>",
-      "description": "到语音房认识新朋友，也可以边看直播边参与聊天。",
+      "title": "一起玩，开直播。<br><em>交个新朋友。</em>",
+      "description": "通过语音房认识新朋友，观看直播并参与互动。",
       "scenes": [
         {
           "id": "voice",
-          "title": "在语音房聊起来",
-          "description": "走进群组语音房，和世界各地的朋友聊聊天。",
+          "title": "语音房畅聊",
+          "description": "加入群组语音房，和各地的朋友一起聊天。",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "边看直播边互动",
-          "description": "打开直播，和主播、房间里的其他人实时交流。",
+          "title": "直播互动",
+          "description": "观看直播，与主播和房间成员实时互动、参与讨论。",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
           "id": "games",
-          "title": "一起玩游戏派对",
-          "description": "在游戏派对里坐下来，和朋友边聊天边玩桌游。",
+          "title": "游戏派对",
+          "description": "加入游戏派对，和朋友边聊边玩桌游。",
           "image": "social-scene-03.png",
           "icon": "gamepad",
           "source": "印度-英文 1.png"
         }
       ],
-      "downloadTitle": "下一位新朋友，<br>等你说声你好。",
-      "downloadText": "下载 TiLike，随时都能相聚。"
+      "downloadTitle": "一句你好，<br>开启下一次相遇。",
+      "downloadText": "把快乐带在身边，下载 TiLike。"
     },
     "footer": {
-      "tagline": "相聚、看直播、认识新朋友。<br>每天多一次聊起来的机会。",
-      "explore": "站内导览",
+      "tagline": "相聚、看直播、认识新朋友。<br>每天都能和彼此多聊一点。",
+      "explore": "探索",
       "support": "用户支持",
       "rules": "安全与规则",
       "terms": "用户服务协议",
@@ -292,181 +292,181 @@
       "copyright": "© 2026 TiLike. 保留所有权利。"
     },
     "about": {
-      "eyebrow": "可以直播的社交平台",
-      "title": "换种方式认识彼此。<br>多一些开心的时刻。",
-      "intro": "在 TiLike，多人视频、直播和语音聊天让大家有更多方式一起交流、一起玩。",
-      "heading": "和更广阔的世界<br>打声招呼。",
+      "eyebrow": "社交直播平台",
+      "title": "换种方式相聚。<br>多一些开心时刻。",
+      "intro": "TiLike 将多人视频、直播和语音聊天连接起来，为人们提供更多互动和享受乐趣的方式。",
+      "heading": "打声招呼，<br>就能认识更大的世界。",
       "paragraphs": [
-        "TiLike 由一家新加坡科技公司创立。我们希望为全球年轻用户做出更有趣的内容和应用，让大家更容易互动，也更能享受相聚的时光。",
-        "我们相信，像 TiLike 这样的应用能拓宽大家的生活圈，让人有更多机会展现自己，也能用新的方式交到朋友。"
+        "TiLike 由一家位于新加坡的科技公司创立。我们希望为世界各地的年轻用户创造更有趣的内容和应用，不断改善人们互动和享受乐趣的方式。",
+        "我们相信，TiLike 这样的产品可以为人们打开更广阔的世界，创造表达自我的机会，也带来结识新朋友的方式。"
       ],
       "values": [
         [
-          "认识聊得来的人",
-          "用多人视频或语音聊天，和世界各地的人聊一聊。"
+          "认识合得来的人",
+          "用多人视频或语音聊天，认识世界各地的朋友。"
         ],
         [
-          "展现自己的风格",
-          "看一场直播，或通过自己的直播展现个性。"
+          "让大家看到你的风格",
+          "看看别人的直播，也可以自己开播展示才艺。"
         ],
         [
-          "相互尊重",
-          "查看安全信息和社区规则，了解有需要时去哪里求助。"
+          "彼此多一份尊重",
+          "安全说明、社区规则和求助方式，都能轻松找到。"
         ]
       ]
     },
     "help": {
-      "eyebrow": "遇到问题，这里有帮助",
-      "title": "先解决问题，<br>再回去开心地聊。",
-      "intro": "查看账号、下载、充值和安全使用方面的常见问题。",
-      "placeholder": "按关键词搜索，如充值或账号",
-      "all": "查看全部问题",
-      "account": "账号相关问题",
+      "eyebrow": "需要帮助，我们在这里",
+      "title": "一点帮助。<br>继续快乐相聚。",
+      "intro": "查找关于账号、下载、充值和安全使用的常见问题。",
+      "placeholder": "搜索问题，例如：充值、账号",
+      "all": "全部问题",
+      "account": "账号与登录",
       "payment": "充值问题",
-      "safety": "安全及举报问题",
-      "download": "下载及网站语言",
+      "safety": "安全与举报",
+      "download": "下载与语言",
       "count": "个问题",
-      "none": "没有搜到相关问题。换个关键词，或联系用户支持。",
-      "more": "还没找到答案？",
-      "moreText": "说说发生了什么，方便我们了解你遇到的问题。",
-      "contact": "向用户支持求助",
+      "none": "没有找到匹配的问题。试试其他关键词，或联系用户支持。",
+      "more": "还需要帮助？",
+      "moreText": "告诉我们发生了什么，帮助我们了解你的问题。",
+      "contact": "联系用户支持",
       "preparation": {
-        "title": "联系用户支持前，可以先准备这些",
+        "title": "联系前，准备这些信息",
         "all": [
-          "选一个最符合你问题的分类。",
-          "备好 TiLike ID，并简单说明问题。"
+          "选择最接近你问题的分类。",
+          "准备好 TiLike 账号 ID 和简要问题描述。"
         ],
         "account": [
-          "记下 TiLike ID、平时的登录方式，以及问题从什么时候开始。",
-          "如果账号被封禁，请附上收到的通知。不要分享密码或验证码。"
+          "账号 ID、常用登录方式，以及问题开始的时间。",
+          "咨询账号限制时附上相关提示；不要提供密码或验证码。"
         ],
         "payment": [
-          "记下账号 ID、交易编号、时间、金额和付款渠道。",
-          "附上遮住敏感信息的付款凭证。不要为了排查问题再付一次。"
+          "账号 ID、交易编号、付款时间、金额及支付渠道。",
+          "准备已隐藏敏感支付信息的凭证；不要为了排查问题重复支付。"
         ],
         "safety": [
-          "准备相关账号或房间 ID、发生时间和简要经过。",
-          "保留相关证据，略去不必要的个人信息。"
+          "相关账号或房间 ID、发生时间及简要说明。",
+          "保留必要证据，避免附带无关个人隐私。"
         ],
         "download": [
-          "记下设备型号、操作系统和你选择的下载渠道。",
-          "说明出现了什么错误，有截图的话也一并附上。"
+          "设备型号、系统版本及使用的下载渠道。",
+          "说明具体报错；有条件时附上错误截图。"
         ]
       }
     },
     "faqs": [
       [
         "account",
-        "登录遇到困难时，怎么寻求帮助？",
-        "先试试以前的登录方式。如果还是进不去，请告诉用户支持遇到了什么问题、使用的设备类型，并在能找到时提供 TiLike ID。请保管好密码和验证码。"
+        "登录遇到问题，怎么办？",
+        "请先确认使用的是此前相同的登录方式。如仍有问题，请提供可用的 TiLike 账号 ID、设备类型和问题描述，联系用户支持。不要提供密码或验证码。"
       ],
       [
         "account",
-        "进不去原来的账号，该怎么求助？",
-        "先准备账号 ID 和常用登录方式，再告诉用户支持最早是什么时候进不去的。团队会说明有哪些找回办法，找回前需要通过验证。"
+        "无法访问原来的账号，如何求助？",
+        "准备好账号 ID 和日常使用的登录方式，向用户支持说明问题开始的时间。账号找回需经过身份核验，具体处理方式以实际支持流程为准。"
       ],
       [
         "account",
-        "账号受到限制或被封禁，可以问谁？",
-        "请把账号 ID 和收到的通知提供给用户支持，并说明具体情况，方便团队核查。是否解封以及审核所需时间，要以实际结果为准。"
+        "账号被限制或封禁，可以在哪里咨询？",
+        "请提供账号 ID 和收到的相关提示，向用户支持清晰说明情况，以便核查。本说明不承诺账号恢复或具体处理时限。"
       ],
       [
         "payment",
-        "充值迟迟没有到账，先查什么？",
-        "先查订单状态，确认充到了哪个账号。保留交易编号、时间、金额和已遮住敏感付款信息的截图。还是没到账就联系用户支持，请勿为排查问题重复付款。"
+        "充值后没有到账，怎么办？",
+        "先检查订单状态，并确认充值账号。保留交易编号、时间、金额及已隐藏敏感支付信息的截图。如问题仍存在，请联系用户支持。不要为了排查问题而重复支付。"
       ],
       [
         "payment",
-        "怎么查一笔付款的明细？",
-        "到所用付款渠道的收据或交易记录里查找。留好交易编号和这笔充值对应的 TiLike 账号 ID，不要发送完整的银行卡信息。"
+        "在哪里查找交易凭证？",
+        "请查看付款渠道的收据或交易记录，保留交易编号和相关 TiLike 账号 ID。不要提交完整银行卡信息。"
       ],
       [
         "safety",
-        "遇到不当行为，该从哪里举报？",
-        "如果应用内有举报入口，可以直接举报，也可以联系用户支持。请附上账号或房间 ID、简短说明及相关证据，并略去他人不必要的隐私信息。"
+        "如何举报不当行为？",
+        "优先使用应用内可用的举报入口，或联系用户支持。提供相关账号或房间 ID、简要描述以及必要证据，避免不必要地披露他人的隐私。"
       ],
       [
         "safety",
-        "平时怎么保护自己的账号？",
-        "别把密码或验证码告诉别人。遇到非官方充值、可疑链接或索要登录信息的请求，要多留心。请通过官方渠道下载和求助。"
+        "如何保护自己的账号？",
+        "不要向他人透露密码和验证码。谨慎对待非官方充值优惠、链接以及索要登录信息的人。通过官方渠道下载应用和寻求帮助。"
       ],
       [
         "download",
-        "TiLike 有哪些下载方式？",
-        "选择 Google Play 可打开 TiLike 官方商店页。App Store 和 Android APK 入口目前用于评审，尚未配置跳转。"
+        "在哪里下载 TiLike？",
+        "通过本站的 App Store、Google Play 或 Android APK 按钮前往现有官方下载渠道。当前评审版本仅展示渠道与样式，暂不跳转下载。"
       ],
       [
         "download",
-        "在哪里切换网站语言？",
-        "在网站顶部的语言菜单中选择。应用内语言需要在应用中单独设置。"
+        "如何切换官网语言？",
+        "使用顶部导航的语言选择器。在菜单中选择需要的官网语言。应用内语言由应用自身的设置管理。"
       ]
     ],
     "safety": {
-      "eyebrow": "让交流多一份尊重",
-      "title": "开心相聚，<br>一起尽一份责任。",
-      "intro": "了解 TiLike 的隐私保护、社区行为要求和求助方式。",
-      "heading": "了解规则，<br>也照顾彼此。",
-      "description": "这里可以查阅隐私信息、平台条款和社区规则，也能了解遇到问题时怎么反映。",
-      "current": "已发布政策",
-      "draft": "待评审"
+      "eyebrow": "让每次相遇，多一点尊重",
+      "title": "好的陪伴。<br>共同的责任。",
+      "intro": "了解 TiLike 的隐私保护、社区行为规范和安全求助方式。",
+      "heading": "了解规则。<br>也照顾彼此。",
+      "description": "从隐私保护、平台协议到社区行为规范和问题反馈，让你需要的信息更容易找到。",
+      "current": "已有政策",
+      "draft": "待确认"
     },
     "policyDescriptions": {
-      "terms": "使用 TiLike 时适用的各项条款。",
-      "privacy": "了解平台如何使用和管理信息。",
-      "children": "了解儿童安全和隐私如何得到保护。",
-      "bullying": "有关如何应对欺凌的拟议说明。",
-      "cookies": "有关 Cookie 及偏好设置的拟议说明。",
-      "community": "关于如何尊重他人、参与社区的拟议指引。",
-      "law": "供有权提交法律请求的机构或人员使用的拟议入口。"
+      "terms": "使用 TiLike 时适用的服务条款。",
+      "privacy": "平台如何处理相关信息。",
+      "children": "有关儿童安全和隐私保护的信息。",
+      "bullying": "拟新增的反欺凌说明入口。",
+      "cookies": "拟新增的 Cookie 说明与偏好控制。",
+      "community": "拟新增的尊重参与和社区行为指南。",
+      "law": "拟新增的合法授权请求入口。"
     },
     "contact": {
-      "eyebrow": "在这里和我们联系",
-      "title": "打声招呼，<br>我们聊聊。",
-      "intro": "遇到问题，或有话想说？选一个适合的方式与我们联系。",
-      "supportTitle": "使用 TiLike 时有疑问？",
-      "supportText": "关于账号登录、充值和安全的问题，可以先到帮助中心看看。",
-      "supportAction": "到帮助中心查找答案",
-      "businessTitle": "有合作想法？",
-      "businessText": "如果想聊商务合作、创作者相关事项，或有其他问题，请填写下方表单。",
-      "formTitle": "说说你想咨询什么",
-      "formIntro": "可在这里试填，看看表单字段和流程。预览不会发送消息。",
+      "eyebrow": "从一句你好开始联系",
+      "title": "一次好的沟通，<br>从这里开始。",
+      "intro": "需要帮助，或有新的想法？找到合适的方式与我们联系。",
+      "supportTitle": "使用 TiLike 遇到问题？",
+      "supportText": "先到帮助中心查找账号、充值与安全问题的说明。",
+      "supportAction": "前往帮助中心",
+      "businessTitle": "想聊聊合作？",
+      "businessText": "通过下方表单描述商务合作、创作者或其他咨询。",
+      "formTitle": "告诉我们你的想法",
+      "formIntro": "评审用表单：用于确认字段和流程，不会发送消息。",
       "name": "你的姓名",
       "email": "电子邮箱",
-      "topic": "请选择咨询主题",
+      "topic": "咨询类型",
       "topics": [
         "账号与用户支持",
         "商务合作",
         "创作者咨询",
         "其他"
       ],
-      "message": "请说明你的问题",
-      "placeholder": "请填写有助于理解问题的细节。不要填写密码、验证码或完整的付款信息。",
-      "consent": "我已阅读隐私政策，并知悉此表单仅供预览。",
-      "submit": "试提交表单",
-      "success": "表单已通过校验。这是预览，消息没有发送。",
-      "again": "再填写一个问题"
+      "message": "详细描述",
+      "placeholder": "请填写有助于理解问题的信息，不要提供密码、验证码或完整支付信息。",
+      "consent": "我已阅读隐私政策，并了解当前为预览表单。",
+      "submit": "预览提交流程",
+      "success": "表单校验通过。当前为预览版本，没有发送任何消息。",
+      "again": "再填写一条咨询"
     },
     "policy": {
-      "source": "TiLike 已发布的政策",
-      "sourceNote": "这里提供政策的英文正文。最新发布版本请通过官方链接查看。",
-      "official": "到官方网站查看现行政策",
-      "draftLabel": "供评审的内容提纲",
-      "draftNote": "这份提纲用于产品评审，尚未作为政策发布。正式上线前，需要补齐并审核最终条文和流程。",
-      "outline": "还有哪些内容要确认",
+      "source": "TiLike 现有政策",
+      "sourceNote": "本政策目前提供英文正文。最新发布版本可通过下方官方政策链接查看。",
+      "official": "查看官网现行政策",
+      "draftLabel": "拟新增的内容结构",
+      "draftNote": "此页为产品评审用结构，不是已发布政策。上线前需补齐并审核正式政策及处理流程。",
+      "outline": "需要确认的内容",
       "back": "返回安全与规则"
     },
     "cookie": {
-      "title": "选择你的 Cookie 偏好",
-      "intro": "为这个预览版选择偏好。本版本不使用分析或广告追踪。",
+      "title": "你的 Cookie 偏好",
+      "intro": "设置当前预览的偏好。本版本不包含分析或广告追踪器。",
       "essential": "必要偏好",
-      "essentialText": "记住你选用的语言和偏好。",
+      "essentialText": "记住所选的语言和偏好设置。",
       "always": "始终可用",
       "analytics": "可选分析",
-      "analyticsText": "可以试用为后续分析预留的开关，目前没有接入分析服务。",
+      "analyticsText": "为后续统计预留的交互示例，目前未接入任何分析服务。",
       "save": "保存偏好",
       "reject": "仅保留必要项",
-      "note": "浏览器支持本地存储时，偏好会保存在这里。最终的 Cookie 分类及同意要求仍待确认。",
-      "saved": "本次预览的偏好已保存。"
+      "note": "浏览器允许时，偏好仅保存在当前浏览器。正式 Cookie 类别与同意要求需另行确认。",
+      "saved": "已保存当前预览的偏好设置。"
     }
   },
   "id": {
@@ -480,40 +480,40 @@
       "download": "Unduh aplikasi"
     },
     "home": {
-      "title": "Nongkrong. Siaran live.<br><em>Kenalan dengan teman baru.</em>",
-      "description": "Kenalan dengan teman baru di ruang suara atau ikut obrolan saat menonton siaran langsung.",
+      "title": "Pesta. Siaran live.<br><em>Temukan teman.</em>",
+      "description": "Kenali teman baru di ruang suara dan ikut mengobrol saat siaran langsung.",
       "scenes": [
         {
           "id": "voice",
-          "title": "Bincang di ruang suara",
-          "description": "Mampir ke ruang suara grup dan ngobrol dengan teman dari seluruh dunia.",
+          "title": "Obrolan ruang suara",
+          "description": "Masuk ke ruang suara grup dan mengobrol dengan teman dari berbagai negara.",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "Ikut ngobrol saat live",
-          "description": "Saat menonton siaran langsung, ngobrol langsung dengan host dan orang lain di ruangan.",
+          "title": "Interaksi siaran langsung",
+          "description": "Tonton siaran langsung dan ikut berdiskusi dengan host serta anggota ruang.",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
           "id": "games",
-          "title": "Main di pesta gim",
-          "description": "Di pesta gim, duduk bareng teman untuk ngobrol sambil main permainan papan.",
+          "title": "Pesta gim",
+          "description": "Ikut pesta gim untuk mengobrol dan bermain permainan papan bersama teman.",
           "image": "social-scene-03.png",
           "icon": "gamepad",
           "source": "印度-英文 1.png"
         }
       ],
-      "downloadTitle": "Ada teman baru<br>untuk disapa.",
-      "downloadText": "Unduh TiLike dan bawa keseruannya ke mana pun."
+      "downloadTitle": "Ada sapaan<br>yang menunggumu.",
+      "downloadText": "Bawa keseruan bersamamu. Unduh TiLike."
     },
     "footer": {
-      "tagline": "Kumpul, tonton siaran live, dan kenalan.<br>Setiap hari ada kesempatan baru untuk terhubung.",
-      "explore": "Jelajahi situs",
+      "tagline": "Kumpul, nikmati siaran live, dan kenalan.<br>Jadi sedikit lebih dekat setiap hari.",
+      "explore": "Jelajahi",
       "support": "Dukungan",
       "rules": "Keamanan & aturan",
       "terms": "Ketentuan Layanan",
@@ -527,65 +527,65 @@
       "copyright": "© 2026 TiLike. Hak cipta dilindungi."
     },
     "about": {
-      "eyebrow": "Tempat bersosialisasi lewat siaran langsung",
-      "title": "Lebih banyak cara bertemu.<br>Lebih banyak momen seru bersama.",
-      "intro": "Di TiLike, video grup, siaran langsung, dan obrolan suara memberi lebih banyak cara untuk berinteraksi dan bersenang-senang bersama.",
+      "eyebrow": "Platform siaran live sosial",
+      "title": "Lebih banyak cara bertemu.<br>Lebih banyak senyum bersama.",
+      "intro": "TiLike menghadirkan video grup, siaran live, dan obrolan suara untuk berinteraksi dan bersenang-senang.",
       "heading": "Sapa dunia<br>yang lebih luas.",
       "paragraphs": [
-        "TiLike didirikan oleh perusahaan teknologi di Singapura. Kami ingin membuat konten dan aplikasi yang lebih menarik bagi anak muda di seluruh dunia, sekaligus memperbaiki cara mereka berinteraksi dan bersenang-senang.",
-        "Kami percaya aplikasi seperti TiLike bisa memperluas dunia seseorang, memberi ruang untuk menunjukkan jati diri, dan membuka cara baru untuk berteman."
+        "TiLike didirikan oleh perusahaan teknologi di Singapura. Tujuan kami adalah menciptakan konten dan aplikasi yang lebih menarik bagi pengguna muda di seluruh dunia serta meningkatkan cara berinteraksi dan bersenang-senang.",
+        "Kami percaya produk seperti TiLike dapat membuka dunia yang lebih luas, memberi kesempatan berekspresi, dan menghadirkan cara baru untuk berteman."
       ],
       "values": [
         [
-          "Temukan teman ngobrol",
-          "Kenalan dengan orang dari berbagai negara lewat video grup dan obrolan suara."
+          "Temukan teman yang nyambung",
+          "Kenalan dengan orang dari seluruh dunia lewat video grup atau obrolan suara."
         ],
         [
           "Tunjukkan gayamu",
-          "Tonton siaran langsung atau tunjukkan kepribadianmu lewat siaranmu sendiri."
+          "Tonton siaran langsung atau tampil di siaranmu sendiri."
         ],
         [
-          "Jaga sikap saling menghargai",
-          "Baca informasi keamanan dan aturan komunitas, serta cari tahu ke mana harus meminta bantuan."
+          "Saling menghargai",
+          "Lihat informasi keamanan, aturan komunitas, dan cara mendapat bantuan."
         ]
       ]
     },
     "help": {
-      "eyebrow": "Bantuan saat dibutuhkan",
-      "title": "Cari bantuan sebentar.<br>Lalu lanjutkan keseruannya.",
-      "intro": "Cari jawaban untuk pertanyaan umum seputar akun, unduhan, isi ulang, dan keamanan.",
-      "placeholder": "Cari topik, misalnya isi ulang atau akun",
-      "all": "Lihat semua pertanyaan",
-      "account": "Bantuan akun",
+      "eyebrow": "Kami di sini untuk membantu",
+      "title": "Sedikit bantuan.<br>Kembali ke keseruan.",
+      "intro": "Temukan jawaban tentang akun, unduhan, isi ulang, dan keamanan.",
+      "placeholder": "Cari pertanyaan, misalnya akun atau isi ulang",
+      "all": "Semua pertanyaan",
+      "account": "Akun & akses",
       "payment": "Isi ulang",
-      "safety": "Keamanan dan pelaporan",
-      "download": "Unduhan dan bahasa situs",
+      "safety": "Keamanan & laporan",
+      "download": "Unduhan & bahasa",
       "count": "pertanyaan",
-      "none": "Tidak ada hasil yang cocok. Coba kata lain atau hubungi dukungan.",
-      "more": "Belum menemukan jawaban?",
-      "moreText": "Jelaskan apa yang terjadi agar kami tahu bantuan apa yang kamu butuhkan.",
-      "contact": "Tanya tim dukungan",
+      "none": "Tidak ada pertanyaan yang sesuai. Coba kata lain atau hubungi dukungan.",
+      "more": "Masih perlu bantuan?",
+      "moreText": "Ceritakan yang terjadi agar kami dapat memahami pertanyaanmu.",
+      "contact": "Hubungi dukungan",
       "preparation": {
-        "title": "Persiapan sebelum meminta bantuan",
+        "title": "Sebelum menghubungi dukungan",
         "all": [
-          "Pilih kategori yang paling sesuai dengan pertanyaanmu.",
-          "Siapkan ID TiLike dan ringkasan masalahnya."
+          "Pilih kategori yang paling sesuai dengan masalah Anda.",
+          "Siapkan ID TiLike dan penjelasan singkat."
         ],
         "account": [
-          "Catat ID TiLike, cara masuk yang biasa kamu pakai, dan kapan masalah mulai terjadi.",
-          "Jika akun ditangguhkan, sertakan pemberitahuannya. Rahasiakan kata sandi dan kode verifikasi."
+          "ID TiLike, metode masuk yang biasa dipakai, dan waktu masalah dimulai.",
+          "Untuk akun yang dibatasi, sertakan pemberitahuannya. Jangan bagikan kata sandi atau kode verifikasi."
         ],
         "payment": [
-          "Catat ID akun, nomor referensi transaksi, waktu, jumlah, dan kanal pembayaran.",
-          "Sertakan bukti pembayaran dengan data sensitif ditutupi. Jangan bayar lagi untuk memeriksa masalahnya."
+          "ID akun, nomor transaksi, waktu, jumlah, dan kanal pembayaran.",
+          "Siapkan bukti dengan data pembayaran sensitif disamarkan. Jangan mengulangi pembayaran untuk mencoba memperbaiki masalah."
         ],
         "safety": [
-          "Siapkan ID akun atau ruang terkait, waktu kejadian, dan ringkasan peristiwanya.",
-          "Simpan bukti yang relevan dan hilangkan informasi pribadi yang tidak diperlukan."
+          "ID akun atau ruang terkait, waktu kejadian, dan penjelasan singkat.",
+          "Simpan bukti yang relevan tanpa informasi pribadi yang tidak diperlukan."
         ],
         "download": [
-          "Catat model perangkat, sistem operasi, dan kanal unduhan yang kamu pilih.",
-          "Jelaskan kesalahannya dan sertakan tangkapan layar jika ada."
+          "Model perangkat, versi sistem operasi, dan kanal unduhan.",
+          "Jelaskan pesan kesalahan dan sertakan tangkapan layar jika tersedia."
         ]
       }
     },
@@ -593,115 +593,115 @@
       [
         "account",
         "Bagaimana jika saya kesulitan masuk?",
-        "Coba cara masuk yang kamu pakai sebelumnya. Jika masih bermasalah, ceritakan ke tim dukungan dan sebutkan jenis perangkat serta ID TiLike jika ada. Rahasiakan kata sandi dan kode verifikasi."
+        "Pastikan kamu menggunakan metode masuk yang sama seperti sebelumnya. Jika masih bermasalah, hubungi dukungan dengan ID TiLike bila tersedia, jenis perangkat, dan penjelasan masalah. Jangan bagikan kata sandi atau kode verifikasi."
       ],
       [
         "account",
-        "Bagaimana cara meminta bantuan untuk mengakses akun kembali?",
-        "Siapkan ID akun dan cara masuk yang biasa dipakai, lalu beri tahu tim dukungan kapan akses mulai bermasalah. Mereka akan menjelaskan langkah pemulihan yang tersedia. Pemulihan memerlukan verifikasi."
+        "Apa yang harus dilakukan jika akun tidak bisa diakses?",
+        "Siapkan ID akun dan metode masuk yang biasanya digunakan. Jelaskan kapan masalah dimulai. Dukungan akan memberi petunjuk pemulihan yang tersedia; pemulihan akun memerlukan verifikasi."
       ],
       [
         "account",
-        "Ke mana saya bisa bertanya jika akun dibatasi atau ditangguhkan?",
-        "Kirim ID akun dan pemberitahuan yang kamu terima ke tim dukungan. Jelaskan masalahnya agar bisa ditinjau. Pemulihan akun dan waktu peninjauan tidak dijamin."
+        "Di mana saya dapat bertanya tentang akun yang ditangguhkan?",
+        "Hubungi dukungan dengan ID akun dan pemberitahuan yang diterima. Jelaskan masalah dengan jelas untuk ditinjau. FAQ ini tidak menjanjikan pemulihan akun atau waktu peninjauan."
       ],
       [
         "payment",
-        "Isi ulang belum masuk. Apa yang perlu diperiksa?",
-        "Cek status pesanan dan akun yang kamu isi ulang. Simpan nomor referensi, waktu, jumlah, dan tangkapan layar dengan data sensitif ditutupi. Jika belum masuk, hubungi tim dukungan. Jangan bayar lagi untuk mengetesnya."
+        "Bagaimana jika isi ulang belum masuk?",
+        "Periksa status pesanan dan akun tujuan isi ulang. Simpan referensi transaksi, waktu, jumlah, dan tangkapan layar dengan detail sensitif disembunyikan. Hubungi dukungan jika masalah berlanjut. Hindari pembayaran ulang hanya untuk mencoba."
       ],
       [
         "payment",
-        "Bagaimana cara melihat rincian pembayaran?",
-        "Lihat struk atau riwayat di kanal pembayaran yang kamu gunakan. Simpan nomor referensi dan ID akun TiLike yang diisi ulang. Jangan kirim data kartu secara lengkap."
+        "Di mana saya menemukan informasi transaksi?",
+        "Periksa tanda terima atau riwayat transaksi pada kanal pembayaran yang digunakan. Simpan nomor referensi dan ID akun TiLike yang terkait. Jangan kirim detail kartu lengkap."
       ],
       [
         "safety",
-        "Ke mana saya bisa melaporkan perilaku yang tidak pantas?",
-        "Gunakan fitur laporan di aplikasi jika tersedia, atau hubungi tim dukungan. Sertakan ID akun atau ruang, ringkasan kejadian, dan bukti yang relevan. Jangan sertakan informasi pribadi orang lain yang tidak diperlukan."
+        "Bagaimana cara melaporkan perilaku tidak pantas?",
+        "Gunakan fitur laporan dalam aplikasi jika tersedia, atau hubungi dukungan. Sertakan ID akun atau ruang, penjelasan singkat, dan bukti yang relevan. Hindari membagikan informasi pribadi orang lain tanpa perlu."
       ],
       [
         "safety",
-        "Apa yang bisa saya lakukan agar akun tetap aman?",
-        "Jangan bagikan kata sandi atau kode verifikasi. Waspadai tawaran isi ulang tidak resmi, tautan mencurigakan, dan permintaan data login. Gunakan kanal resmi untuk unduhan dan bantuan."
+        "Bagaimana menjaga keamanan akun?",
+        "Rahasiakan kata sandi dan kode verifikasi. Waspadai penawaran isi ulang tidak resmi, tautan mencurigakan, atau pihak yang meminta data masuk. Gunakan kanal unduhan dan dukungan resmi."
       ],
       [
         "download",
-        "Apa saja pilihan untuk mengunduh TiLike?",
-        "Pilih Google Play untuk membuka halaman resmi TiLike. Opsi App Store dan APK Android ditampilkan untuk peninjauan dan belum memiliki tujuan aktif."
+        "Di mana saya dapat mengunduh TiLike?",
+        "Gunakan tautan App Store, Google Play, atau APK Android di situs ini. Tombol akan membuka tujuan unduhan resmi yang sudah ada dan memerlukan koneksi internet."
       ],
       [
         "download",
-        "Di mana saya bisa mengganti bahasa situs?",
-        "Pilih bahasa dari menu di bagian atas situs. Jika ingin mengganti bahasa aplikasi, atur langsung di aplikasinya."
+        "Bagaimana mengganti bahasa situs?",
+        "Gunakan pemilih bahasa pada navigasi atas. Pilih bahasa situs yang diinginkan dari menu. Bahasa aplikasi diatur secara terpisah."
       ]
     ],
     "safety": {
-      "eyebrow": "Ruang untuk obrolan yang saling menghargai",
-      "title": "Nikmati waktu bersama.<br>Ambil bagian menjaga suasana.",
-      "intro": "Lihat cara TiLike menangani privasi dan perilaku komunitas, serta tempat mencari bantuan.",
-      "heading": "Pahami aturannya.<br>Saling jaga satu sama lain.",
-      "description": "Di sini kamu bisa membaca informasi privasi, ketentuan platform, dan aturan komunitas, serta melihat cara menyampaikan masalah.",
-      "current": "Kebijakan yang sudah terbit",
-      "draft": "Menunggu peninjauan"
+      "eyebrow": "Tempat terhubung yang saling menghormati",
+      "title": "Teman yang baik.<br>Tanggung jawab bersama.",
+      "intro": "Temukan informasi privasi, perilaku komunitas, dan cara mendapatkan bantuan di TiLike.",
+      "heading": "Kenali aturannya.<br>Peduli satu sama lain.",
+      "description": "Temukan informasi yang diperlukan: privasi, ketentuan platform, perilaku komunitas, serta cara menyampaikan masalah.",
+      "current": "Kebijakan saat ini",
+      "draft": "Untuk ditinjau"
     },
     "policyDescriptions": {
-      "terms": "Ketentuan yang berlaku saat kamu menggunakan TiLike.",
-      "privacy": "Lihat bagaimana platform menggunakan dan mengelola informasi.",
-      "children": "Cara keamanan dan privasi anak dilindungi.",
-      "bullying": "Rancangan panduan untuk menghadapi perundungan.",
-      "cookies": "Rancangan penjelasan tentang cookie dan cara mengatur preferensi.",
-      "community": "Rancangan panduan untuk berpartisipasi dengan saling menghargai.",
-      "law": "Usulan kanal permintaan hukum resmi."
+      "terms": "Ketentuan yang berlaku saat menggunakan TiLike.",
+      "privacy": "Cara informasi ditangani oleh platform.",
+      "children": "Informasi perlindungan keamanan dan privasi anak.",
+      "bullying": "Usulan akses panduan anti-perundungan.",
+      "cookies": "Usulan penjelasan cookie dan pengaturan preferensi.",
+      "community": "Usulan panduan partisipasi yang saling menghormati.",
+      "law": "Usulan akses permintaan hukum yang sah."
     },
     "contact": {
-      "eyebrow": "Di sini kamu bisa menghubungi kami",
-      "title": "Sapa kami.<br>Mari ngobrol.",
-      "intro": "Butuh bantuan atau ada yang ingin disampaikan? Pilih cara menghubungi kami yang sesuai.",
-      "supportTitle": "Ada pertanyaan tentang TiLike?",
-      "supportText": "Untuk masalah akses akun, isi ulang, dan keamanan, mulai dari pusat bantuan.",
-      "supportAction": "Cari jawaban di pusat bantuan",
-      "businessTitle": "Tertarik bekerja sama?",
-      "businessText": "Gunakan formulir di bawah untuk ide kerja sama, pertanyaan kreator, atau pertanyaan lainnya.",
-      "formTitle": "Sampaikan yang kamu butuhkan",
-      "formIntro": "Coba pratinjau ini untuk melihat kolom dan langkahnya. Pesan tidak akan dikirim.",
+      "eyebrow": "Mari terhubung",
+      "title": "Percakapan yang baik<br>dimulai dengan sapaan.",
+      "intro": "Perlu bantuan atau ingin berbagi ide? Pilih cara yang tepat untuk menghubungi kami.",
+      "supportTitle": "Perlu bantuan dengan TiLike?",
+      "supportText": "Temukan panduan tentang akun, isi ulang, dan keamanan di pusat bantuan.",
+      "supportAction": "Buka pusat bantuan",
+      "businessTitle": "Punya ide kerja sama?",
+      "businessText": "Gunakan formulir di bawah untuk pertanyaan kerja sama bisnis, kreator, dan pertanyaan umum.",
+      "formTitle": "Kirim pertanyaan",
+      "formIntro": "Formulir pratinjau: tinjau kolom dan alurnya. Tidak ada pesan yang akan dikirim.",
       "name": "Nama",
       "email": "Alamat email",
-      "topic": "Pilih topik",
+      "topic": "Topik pertanyaan",
       "topics": [
         "Akun & dukungan",
         "Kerja sama bisnis",
         "Pertanyaan kreator",
         "Lainnya"
       ],
-      "message": "Jelaskan pertanyaanmu",
-      "placeholder": "Tambahkan detail yang membantu kami memahami pertanyaanmu. Jangan tulis kata sandi, kode verifikasi, atau data pembayaran lengkap.",
-      "consent": "Saya sudah membaca Kebijakan Privasi dan memahami bahwa formulir ini hanya untuk pratinjau.",
-      "submit": "Coba kirim formulir",
-      "success": "Formulir lolos pemeriksaan. Ini hanya pratinjau, jadi tidak ada pesan yang dikirim.",
-      "again": "Ajukan pertanyaan lain"
+      "message": "Ceritakan lebih lanjut",
+      "placeholder": "Sertakan detail yang menjelaskan pertanyaanmu. Jangan masukkan kata sandi, kode verifikasi, atau informasi pembayaran lengkap.",
+      "consent": "Saya telah membaca Kebijakan Privasi dan memahami ini adalah formulir pratinjau.",
+      "submit": "Pratinjau pengiriman",
+      "success": "Formulir berhasil divalidasi. Ini adalah pratinjau; tidak ada pesan yang dikirim.",
+      "again": "Buat pertanyaan lain"
     },
     "policy": {
-      "source": "Kebijakan resmi TiLike",
-      "sourceNote": "Kebijakan ini tersedia dalam bahasa Inggris di sini. Buka tautan resmi untuk membaca versi terbaru.",
-      "official": "Baca kebijakan di situs resmi",
-      "draftLabel": "Kerangka untuk ditinjau",
-      "draftNote": "Kerangka ini dipakai untuk peninjauan produk dan belum menjadi kebijakan resmi. Naskah akhir dan prosedurnya perlu tersedia dan disetujui sebelum peluncuran.",
-      "outline": "Hal yang masih perlu dikonfirmasi",
+      "source": "Kebijakan TiLike saat ini",
+      "sourceNote": "Kebijakan ini tersedia dalam bahasa Inggris. Buka tautan kebijakan resmi untuk versi terbaru yang diterbitkan.",
+      "official": "Buka kebijakan resmi saat ini",
+      "draftLabel": "Usulan kerangka konten",
+      "draftNote": "Halaman ini adalah kerangka peninjauan produk, bukan kebijakan yang diterbitkan. Konten final dan proses harus disediakan serta disetujui sebelum peluncuran.",
+      "outline": "Konten yang perlu dikonfirmasi",
       "back": "Kembali ke keamanan & aturan"
     },
     "cookie": {
-      "title": "Atur preferensi cookie",
-      "intro": "Tentukan preferensimu untuk pratinjau ini. Versi ini tidak menggunakan analitik atau pelacakan iklan.",
+      "title": "Preferensi cookie kamu",
+      "intro": "Pilih preferensi untuk pratinjau ini. Tidak ada pelacak analitik atau iklan.",
       "essential": "Preferensi penting",
-      "essentialText": "Mengingat bahasa dan pengaturan yang kamu pilih.",
-      "always": "Tersedia setiap saat",
+      "essentialText": "Mengingat bahasa dan preferensi yang dipilih.",
+      "always": "Selalu tersedia",
       "analytics": "Analitik opsional",
-      "analyticsText": "Coba pengaturan untuk analitik di masa depan. Belum ada layanan analitik yang terhubung.",
+      "analyticsText": "Contoh kontrol untuk pengukuran mendatang. Tidak ada layanan analitik terhubung.",
       "save": "Simpan preferensi",
       "reject": "Hanya yang penting",
-      "note": "Pilihanmu disimpan di peramban ini jika penyimpanan lokal tersedia. Kategori cookie dan persyaratan persetujuan akhir masih perlu dikonfirmasi.",
-      "saved": "Pilihanmu sudah tersimpan untuk pratinjau ini."
+      "note": "Preferensi disimpan di browser ini jika penyimpanan lokal tersedia. Kategori cookie dan persetujuan final perlu dikonfirmasi.",
+      "saved": "Preferensi pratinjau telah disimpan."
     }
   },
   "hi": {
@@ -715,40 +715,40 @@
       "download": "ऐप डाउनलोड करें"
     },
     "home": {
-      "title": "साथ मिलें। लाइव आएँ।<br><em>नई दोस्ती करें।</em>",
-      "description": "वॉइस रूम में नए लोगों से मिलें या लाइव स्ट्रीम देखते हुए बातचीत में शामिल हों।",
+      "title": "मिलें। लाइव आएँ।<br><em>नए दोस्त बनाएँ।</em>",
+      "description": "वॉइस रूम में नए दोस्तों से मिलें और लाइव स्ट्रीम के दौरान बातचीत में शामिल हों।",
       "scenes": [
         {
           "id": "voice",
-          "title": "वॉइस रूम में गपशप",
-          "description": "ग्रुप वॉइस रूम में आएँ और दुनिया भर के दोस्तों से गपशप करें।",
+          "title": "वॉइस रूम में बातें करें",
+          "description": "ग्रुप वॉइस रूम में शामिल हों और दुनिया भर के दोस्तों से बात करें।",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "लाइव में बातचीत करें",
-          "description": "लाइव स्ट्रीम देखते हुए होस्ट और रूम में मौजूद लोगों से सीधे बात करें।",
+          "title": "लाइव बातचीत",
+          "description": "लाइव स्ट्रीम देखें और होस्ट व रूम के सदस्यों से उसी समय बातचीत करें।",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
           "id": "games",
-          "title": "गेम पार्टी में खेलें",
-          "description": "गेम पार्टी में दोस्तों के साथ बैठें, बातें करें और बोर्ड गेम खेलें।",
+          "title": "गेम पार्टी",
+          "description": "गेम पार्टी में शामिल हों और दोस्तों के साथ बातें करते हुए बोर्ड गेम खेलें।",
           "image": "social-scene-03.png",
           "icon": "gamepad",
           "source": "印度-英文 1.png"
         }
       ],
-      "downloadTitle": "किसी नए दोस्त से<br>हैलो कहें।",
-      "downloadText": "TiLike डाउनलोड करें और महफ़िल अपने साथ ले जाएँ।"
+      "downloadTitle": "एक नया हैलो<br>आपके इंतज़ार में है।",
+      "downloadText": "पार्टी को साथ ले चलें। TiLike डाउनलोड करें।"
     },
     "footer": {
-      "tagline": "साथ मिलें, लाइव देखें और दोस्त बनाएँ।<br>हर दिन किसी से जुड़ने का एक और मौका।",
-      "explore": "साइट देखें",
+      "tagline": "साथ मिलें, लाइव का मज़ा लें और दोस्त बनाएँ।<br>हर दिन एक-दूसरे से थोड़ा और जुड़ें।",
+      "explore": "जानें",
       "support": "सहायता",
       "rules": "सुरक्षा और नियम",
       "terms": "सेवा की शर्तें",
@@ -762,181 +762,181 @@
       "copyright": "© 2026 TiLike. सर्वाधिकार सुरक्षित।"
     },
     "about": {
-      "eyebrow": "लाइव स्ट्रीम वाला सोशल प्लेटफ़ॉर्म",
-      "title": "मिलने के और तरीके।<br>साथ में खुशी के और पल।",
-      "intro": "TiLike पर ग्रुप वीडियो, लाइव स्ट्रीम और वॉइस चैट से साथ वक्त बिताने और मज़े करने के और तरीके मिलते हैं।",
-      "heading": "एक बड़ी दुनिया को<br>हैलो कहें।",
+      "eyebrow": "लोगों को जोड़ने वाला लाइव स्ट्रीमिंग प्लेटफ़ॉर्म",
+      "title": "मिलने के और तरीके।<br>मुस्कुराने के और मौके।",
+      "intro": "TiLike पर ग्रुप वीडियो, लाइव स्ट्रीम और वॉइस चैट के साथ मिलें, बातचीत करें और मज़े करें।",
+      "heading": "एक हैलो से<br>खुलती है बड़ी दुनिया।",
       "paragraphs": [
-        "TiLike की शुरुआत सिंगापुर की एक टेक कंपनी ने की। हमारा मकसद दुनिया भर के युवाओं के लिए ज़्यादा दिलचस्प कंटेंट और ऐप बनाना और उनके मिलने-जुलने व मज़े करने के तरीकों को बेहतर बनाना है।",
-        "हम मानते हैं कि TiLike जैसे ऐप लोगों की दुनिया बड़ी कर सकते हैं, उन्हें खुद को ज़ाहिर करने की जगह दे सकते हैं और नई दोस्ती के रास्ते खोल सकते हैं।"
+        "TiLike की शुरुआत सिंगापुर की एक तकनीकी कंपनी ने की थी। हमारा उद्देश्य दुनिया भर के युवाओं के लिए दिलचस्प कंटेंट और ऐप बनाना है, ताकि लोग बेहतर तरीके से जुड़ सकें और मनोरंजन कर सकें।",
+        "हम मानते हैं कि TiLike जैसे उत्पाद लोगों को अपनी बात रखने, नए दोस्त बनाने और एक बड़ी दुनिया से जुड़ने के अवसर देते हैं।"
       ],
       "values": [
         [
-          "बात करने के लिए लोग ढूँढें",
-          "ग्रुप वीडियो और वॉइस चैट के ज़रिए दुनिया भर के लोगों से जुड़ें।"
+          "अपने जैसे दोस्त ढूँढें",
+          "ग्रुप वीडियो या वॉइस चैट में दुनिया भर के लोगों से मिलें।"
         ],
         [
           "अपना अंदाज़ दिखाएँ",
-          "लाइव स्ट्रीम देखें या अपने लाइव शो में अपना अंदाज़ दिखाएँ।"
+          "लाइव स्ट्रीम देखें या खुद लाइव आकर अपना हुनर दिखाएँ।"
         ],
         [
           "एक-दूसरे का सम्मान करें",
-          "सुरक्षा की जानकारी और समुदाय के नियम पढ़ें, और जानें कि मदद कहाँ मिलेगी।"
+          "सुरक्षा की जानकारी, समुदाय के नियम और मदद पाने के तरीके देखें।"
         ]
       ]
     },
     "help": {
-      "eyebrow": "ज़रूरत के समय मदद",
-      "title": "थोड़ी मदद लें।<br>फिर मज़े जारी रखें।",
-      "intro": "अकाउंट, डाउनलोड, रिचार्ज और सुरक्षित इस्तेमाल से जुड़े आम सवालों के जवाब देखें।",
-      "placeholder": "विषय खोजें, जैसे रिचार्ज या अकाउंट",
-      "all": "सभी सवाल देखें",
-      "account": "अकाउंट की मदद",
+      "eyebrow": "हम आपकी मदद के लिए हैं",
+      "title": "थोड़ी मदद।<br>फिर से पार्टी शुरू।",
+      "intro": "अकाउंट, डाउनलोड, रिचार्ज और सुरक्षा से जुड़े सवालों के जवाब पाएँ।",
+      "placeholder": "सवाल खोजें, जैसे रिचार्ज या अकाउंट",
+      "all": "सभी सवाल",
+      "account": "अकाउंट और लॉगिन",
       "payment": "रिचार्ज",
-      "safety": "सुरक्षा और रिपोर्ट करने की मदद",
-      "download": "डाउनलोड और वेबसाइट की भाषा",
+      "safety": "सुरक्षा और रिपोर्ट",
+      "download": "डाउनलोड और भाषा",
       "count": "सवाल",
-      "none": "खोज से कोई सवाल नहीं मिला। दूसरा शब्द आज़माएँ या सहायता टीम से संपर्क करें।",
-      "more": "जवाब अभी तक नहीं मिला?",
-      "moreText": "बताएँ क्या हुआ, ताकि हम समझ सकें कि आपको किस मदद की ज़रूरत है।",
-      "contact": "सहायता टीम से पूछें",
+      "none": "कोई मेल खाता सवाल नहीं मिला। दूसरा शब्द खोजें या सहायता से संपर्क करें।",
+      "more": "अभी भी मदद चाहिए?",
+      "moreText": "क्या हुआ, हमें बताएँ ताकि हम आपका सवाल समझ सकें।",
+      "contact": "सहायता से संपर्क करें",
       "preparation": {
-        "title": "सहायता माँगने से पहले तैयारी",
+        "title": "सहायता से संपर्क करने से पहले",
         "all": [
-          "अपने सवाल से सबसे मिलती-जुलती श्रेणी चुनें।",
-          "अपना TiLike ID और समस्या का छोटा-सा विवरण तैयार रखें।"
+          "अपने सवाल से संबंधित श्रेणी चुनें।",
+          "अपनी TiLike ID और समस्या का संक्षिप्त विवरण तैयार रखें।"
         ],
         "account": [
-          "अपना TiLike ID, लॉग इन का सामान्य तरीका और समस्या शुरू होने का समय नोट करें।",
-          "अगर अकाउंट निलंबित है, तो मिला नोटिस शामिल करें। पासवर्ड और सत्यापन कोड निजी रखें।"
+          "अपनी TiLike ID, सामान्य लॉगिन तरीका और समस्या शुरू होने का समय बताएँ।",
+          "अकाउंट निलंबित है तो उसकी सूचना संलग्न करें। पासवर्ड या सत्यापन कोड साझा न करें।"
         ],
         "payment": [
-          "अकाउंट ID, लेन-देन का रेफ़रेंस नंबर, समय, रकम और भुगतान का माध्यम नोट करें।",
-          "रसीद भेजने से पहले संवेदनशील जानकारी छिपाएँ। समस्या जाँचने के लिए दोबारा भुगतान न करें।"
+          "अकाउंट ID, लेनदेन संख्या, समय, राशि और भुगतान का माध्यम तैयार रखें।",
+          "संवेदनशील भुगतान जानकारी छिपाकर रसीद संलग्न करें। समस्या जाँचने के लिए दोबारा भुगतान न करें।"
         ],
         "safety": [
-          "संबंधित अकाउंट या रूम का ID, समय और घटना का छोटा विवरण तैयार रखें।",
-          "ज़रूरी सबूत सुरक्षित रखें और गैरज़रूरी निजी जानकारी शामिल न करें।"
+          "संबंधित अकाउंट या रूम ID, समय और संक्षिप्त विवरण दें।",
+          "ज़रूरी सबूत सुरक्षित रखें। अनावश्यक निजी जानकारी साझा न करें।"
         ],
         "download": [
-          "डिवाइस का मॉडल, ऑपरेटिंग सिस्टम और चुना हुआ डाउनलोड माध्यम नोट करें।",
-          "गड़बड़ी का विवरण दें और अगर स्क्रीनशॉट है तो उसे भी जोड़ें।"
+          "डिवाइस का मॉडल, ऑपरेटिंग सिस्टम और डाउनलोड का माध्यम बताएँ।",
+          "समस्या का विवरण दें और उपलब्ध हो तो स्क्रीनशॉट संलग्न करें।"
         ]
       }
     },
     "faqs": [
       [
         "account",
-        "लॉग इन करने में दिक्कत हो तो क्या करें?",
-        "पहले वाला लॉग इन तरीका आज़माएँ। फिर भी दिक्कत हो तो सहायता टीम को समस्या और डिवाइस का प्रकार बताएँ। TiLike ID हो तो वह भी दें। पासवर्ड और सत्यापन कोड निजी रखें।"
+        "लॉगिन में मदद कैसे मिलेगी?",
+        "पहले वाला लॉगिन तरीका ही इस्तेमाल करें। समस्या बनी रहे तो अपनी TiLike ID, डिवाइस का प्रकार और समस्या का विवरण सहायता को भेजें। पासवर्ड या सत्यापन कोड कभी साझा न करें।"
       ],
       [
         "account",
-        "अपने अकाउंट में वापस जाने के लिए मदद कैसे लें?",
-        "अकाउंट ID और लॉग इन का सामान्य तरीका तैयार रखें। सहायता टीम को बताएँ कि अकाउंट कब से नहीं खुल रहा। टीम उपलब्ध तरीके बताएगी। अकाउंट वापस पाने के लिए सत्यापन ज़रूरी है।"
+        "अकाउंट नहीं खुल रहा हो तो क्या करें?",
+        "अपनी अकाउंट ID और सामान्य लॉगिन तरीका तैयार रखें। सहायता को बताएँ कि समस्या कब शुरू हुई। वे उपलब्ध रिकवरी विकल्प बताएँगे; अकाउंट रिकवरी के लिए सत्यापन आवश्यक है।"
       ],
       [
         "account",
-        "अकाउंट पर रोक लगी हो तो किससे पूछें?",
-        "सहायता टीम को अपना अकाउंट ID और मिला नोटिस दें। समस्या समझाएँ ताकि उसकी समीक्षा हो सके। अकाउंट बहाल होने या समीक्षा के समय की गारंटी नहीं है।"
+        "निलंबित अकाउंट के बारे में कहाँ पूछें?",
+        "अकाउंट ID और मिली सूचना के साथ सहायता से संपर्क करें। समीक्षा के लिए समस्या साफ़ बताएँ। यह FAQ अकाउंट बहाल होने या समीक्षा की समय सीमा का वादा नहीं करता।"
       ],
       [
         "payment",
-        "रिचार्ज नहीं दिख रहा। क्या जाँचें?",
-        "ऑर्डर की स्थिति और जिस अकाउंट में रिचार्ज किया, उसे जाँचें। रेफ़रेंस नंबर, समय, रकम और संवेदनशील भुगतान जानकारी छिपाकर स्क्रीनशॉट रखें। रकम न दिखे तो सहायता टीम से संपर्क करें। जाँच के लिए दोबारा भुगतान न करें।"
+        "रिचार्ज दिखाई न दे तो क्या करें?",
+        "ऑर्डर की स्थिति और रिचार्ज किए गए अकाउंट की जाँच करें। लेनदेन संख्या, समय, राशि और संवेदनशील जानकारी छिपाया हुआ स्क्रीनशॉट रखें। समस्या बनी रहे तो सहायता से संपर्क करें। केवल जाँच के लिए दोबारा भुगतान न करें।"
       ],
       [
         "payment",
-        "भुगतान की जानकारी कैसे देखें?",
-        "अपने भुगतान माध्यम की रसीद या लेन-देन का इतिहास देखें। रेफ़रेंस नंबर और रिचार्ज किए गए TiLike अकाउंट का ID रखें। कार्ड की पूरी जानकारी न भेजें।"
+        "लेनदेन की जानकारी कहाँ मिलेगी?",
+        "इस्तेमाल किए गए भुगतान माध्यम की रसीद या लेनदेन का इतिहास देखें। संदर्भ संख्या और संबंधित TiLike ID सुरक्षित रखें। अपने कार्ड की पूरी जानकारी न भेजें।"
       ],
       [
         "safety",
-        "गलत व्यवहार की रिपोर्ट कहाँ करें?",
-        "ऐप में रिपोर्ट का विकल्प हो तो उसे इस्तेमाल करें, या सहायता टीम से संपर्क करें। अकाउंट या रूम का ID, छोटा विवरण और संबंधित सबूत दें। दूसरों की निजी जानकारी ज़रूरत होने पर ही दें।"
+        "अनुचित व्यवहार की रिपोर्ट कैसे करें?",
+        "उपलब्ध होने पर ऐप के रिपोर्ट विकल्प का इस्तेमाल करें या सहायता से संपर्क करें। अकाउंट या रूम ID, विवरण और संबंधित सबूत दें। किसी की निजी जानकारी अनावश्यक रूप से साझा न करें।"
       ],
       [
         "safety",
-        "अकाउंट सुरक्षित रखने के लिए क्या करें?",
-        "पासवर्ड या सत्यापन कोड साझा न करें। गैर-आधिकारिक रिचार्ज ऑफ़र, संदिग्ध लिंक और लॉग इन की जानकारी माँगने वालों से सावधान रहें। आधिकारिक डाउनलोड और सहायता माध्यम ही इस्तेमाल करें।"
+        "अपना अकाउंट सुरक्षित कैसे रखें?",
+        "पासवर्ड और सत्यापन कोड निजी रखें। अनौपचारिक रिचार्ज ऑफ़र, संदिग्ध लिंक और लॉगिन जानकारी माँगने वालों से सावधान रहें। आधिकारिक डाउनलोड और सहायता माध्यमों का इस्तेमाल करें।"
       ],
       [
         "download",
-        "TiLike डाउनलोड करने के कौन-से विकल्प हैं?",
-        "TiLike का आधिकारिक पेज खोलने के लिए Google Play चुनें। App Store और Android APK के विकल्प समीक्षा के लिए दिखाए गए हैं। उनके लिंक अभी सक्रिय नहीं हैं।"
+        "TiLike कहाँ से डाउनलोड करें?",
+        "इस वेबसाइट पर App Store, Google Play या Android APK के विकल्प चुनें। वर्तमान समीक्षा संस्करण में केवल डाउनलोड विकल्प दिखाए गए हैं; डाउनलोड लिंक अभी सक्रिय नहीं हैं।"
       ],
       [
         "download",
-        "वेबसाइट की भाषा कहाँ बदलें?",
-        "साइट के ऊपर दिए मेनू से भाषा चुनें। ऐप की भाषा बदलने के लिए उसकी अपनी सेटिंग इस्तेमाल करें।"
+        "वेबसाइट की भाषा कैसे बदलें?",
+        "ऊपर दिए भाषा मेनू से वेबसाइट की भाषा चुनें। ऐप की भाषा अलग से बदली जाती है।"
       ]
     ],
     "safety": {
-      "eyebrow": "सम्मान से बातचीत की जगह",
-      "title": "साथ का आनंद लें।<br>अपनी ज़िम्मेदारी निभाएँ।",
-      "intro": "जानें कि TiLike पर निजता और समुदाय के व्यवहार से जुड़े नियम क्या हैं और मदद कहाँ मिलेगी।",
-      "heading": "नियम समझें।<br>एक-दूसरे का ख्याल रखें।",
-      "description": "यहाँ निजता की जानकारी, प्लेटफ़ॉर्म की शर्तें और समुदाय के नियम देखें, और जानें कि कोई चिंता हो तो उसे कैसे उठाएँ।",
-      "current": "प्रकाशित नीति",
-      "draft": "समीक्षा बाकी है"
+      "eyebrow": "सम्मान के साथ जुड़ने की जगह",
+      "title": "अच्छा साथ।<br>साझी ज़िम्मेदारी।",
+      "intro": "TiLike पर गोपनीयता, समुदाय के व्यवहार और सहायता की जानकारी पाएँ।",
+      "heading": "नियम जानें।<br>एक-दूसरे का ध्यान रखें।",
+      "description": "गोपनीयता, सेवा की शर्तों, समुदाय के नियमों और समस्या बताने के तरीकों की जानकारी यहाँ पाएँ।",
+      "current": "वर्तमान नीति",
+      "draft": "समीक्षा के लिए"
     },
     "policyDescriptions": {
-      "terms": "TiLike इस्तेमाल करते समय लागू होने वाली शर्तें।",
-      "privacy": "देखें कि प्लेटफ़ॉर्म जानकारी का इस्तेमाल और प्रबंधन कैसे करता है।",
-      "children": "जानें कि बच्चों की सुरक्षा और निजता कैसे बचाई जाती है।",
-      "bullying": "बुलीइंग से निपटने के लिए प्रस्तावित मार्गदर्शन।",
-      "cookies": "कुकी और उनकी प्राथमिकताएँ सँभालने की प्रस्तावित जानकारी।",
-      "community": "एक-दूसरे का सम्मान करते हुए समुदाय में भाग लेने का प्रस्तावित मार्गदर्शन।",
-      "law": "अधिकृत कानूनी अनुरोध भेजने का प्रस्तावित माध्यम।"
+      "terms": "TiLike इस्तेमाल करने की शर्तें।",
+      "privacy": "प्लेटफ़ॉर्म पर जानकारी कैसे संभाली जाती है।",
+      "children": "बच्चों की सुरक्षा और गोपनीयता की जानकारी।",
+      "bullying": "उत्पीड़न विरोधी मार्गदर्शन की प्रस्तावित रूपरेखा।",
+      "cookies": "कुकी और प्राथमिकताओं के बारे में प्रस्तावित जानकारी।",
+      "community": "सम्मानपूर्वक भागीदारी के प्रस्तावित दिशानिर्देश।",
+      "law": "अधिकृत कानूनी अनुरोधों के लिए प्रस्तावित प्रवेश बिंदु।"
     },
     "contact": {
-      "eyebrow": "हमसे संपर्क करने की जगह",
-      "title": "हैलो कहें।<br>चलें, बात करें।",
-      "intro": "मदद चाहिए या कुछ बताना चाहते हैं? हमसे संपर्क करने का सही तरीका चुनें।",
-      "supportTitle": "TiLike के बारे में कोई सवाल है?",
-      "supportText": "अकाउंट में जाने, रिचार्ज और सुरक्षा से जुड़े सवालों के लिए पहले सहायता केंद्र देखें।",
-      "supportAction": "सहायता केंद्र में जवाब देखें",
-      "businessTitle": "साथ काम करने का विचार है?",
-      "businessText": "साझेदारी के सुझाव, क्रिएटर से जुड़े सवाल या दूसरी पूछताछ के लिए नीचे का फ़ॉर्म भरें।",
-      "formTitle": "बताएँ कि आपको क्या चाहिए",
-      "formIntro": "इस प्रीव्यू में फ़ील्ड और प्रक्रिया आज़माएँ। कोई संदेश नहीं भेजा जाएगा।",
+      "eyebrow": "आइए बात करें",
+      "title": "अच्छी बातचीत<br>हैलो से शुरू होती है।",
+      "intro": "मदद चाहिए या कुछ साझा करना चाहते हैं? हमसे जुड़ने का सही तरीका चुनें।",
+      "supportTitle": "TiLike में मदद चाहिए?",
+      "supportText": "अकाउंट, रिचार्ज और सुरक्षा के लिए सहायता केंद्र में जानकारी देखें।",
+      "supportAction": "सहायता केंद्र खोलें",
+      "businessTitle": "साझेदारी करना चाहते हैं?",
+      "businessText": "व्यावसायिक सहयोग, क्रिएटर या सामान्य सवालों के लिए नीचे दिए फ़ॉर्म का इस्तेमाल करें।",
+      "formTitle": "अपना सवाल भेजें",
+      "formIntro": "यह प्रीव्यू फ़ॉर्म है। फ़ील्ड और प्रक्रिया देखें; कोई संदेश नहीं भेजा जाएगा।",
       "name": "आपका नाम",
       "email": "ईमेल पता",
-      "topic": "विषय चुनें",
+      "topic": "किस विषय में?",
       "topics": [
         "अकाउंट और सहायता",
         "व्यावसायिक सहयोग",
         "क्रिएटर संबंधी सवाल",
         "अन्य"
       ],
-      "message": "अपना सवाल समझाएँ",
-      "placeholder": "सवाल समझने के लिए ज़रूरी जानकारी दें। पासवर्ड, सत्यापन कोड या भुगतान की पूरी जानकारी न लिखें।",
-      "consent": "मैंने गोपनीयता नीति पढ़ी है और मुझे पता है कि यह फ़ॉर्म प्रीव्यू के लिए है।",
-      "submit": "फ़ॉर्म भेजकर देखें",
-      "success": "फ़ॉर्म की जाँच सफल रही। यह प्रीव्यू था, इसलिए कोई संदेश नहीं भेजा गया।",
-      "again": "एक और सवाल पूछें"
+      "message": "थोड़ा और बताएँ",
+      "placeholder": "अपना सवाल समझाने के लिए ज़रूरी जानकारी दें। पासवर्ड, सत्यापन कोड या भुगतान की पूरी जानकारी न दें।",
+      "consent": "मैंने गोपनीयता नीति पढ़ ली है और समझता/समझती हूँ कि यह प्रीव्यू फ़ॉर्म है।",
+      "submit": "भेजने की प्रक्रिया देखें",
+      "success": "फ़ॉर्म की जाँच सफल रही। यह प्रीव्यू है; कोई संदेश नहीं भेजा गया।",
+      "again": "नया सवाल लिखें"
     },
     "policy": {
-      "source": "TiLike की प्रकाशित नीति",
-      "sourceNote": "यहाँ नीति अंग्रेज़ी में है। सबसे नया प्रकाशित संस्करण देखने के लिए आधिकारिक लिंक खोलें।",
-      "official": "आधिकारिक साइट पर मौजूदा नीति पढ़ें",
-      "draftLabel": "समीक्षा के लिए रूपरेखा",
-      "draftNote": "यह रूपरेखा उत्पाद की समीक्षा के लिए है और अभी प्रकाशित नीति नहीं है। लॉन्च से पहले अंतिम पाठ और प्रक्रिया उपलब्ध कराकर मंज़ूर करानी होगी।",
-      "outline": "किन बातों की पुष्टि बाकी है",
-      "back": "सुरक्षा और नियम पर लौटें"
+      "source": "TiLike की मौजूदा नीति",
+      "sourceNote": "यह नीति अभी अंग्रेज़ी में उपलब्ध है। नवीनतम प्रकाशित संस्करण के लिए आधिकारिक लिंक खोलें।",
+      "official": "मौजूदा आधिकारिक नीति खोलें",
+      "draftLabel": "प्रस्तावित सामग्री की रूपरेखा",
+      "draftNote": "यह पन्ना उत्पाद समीक्षा की रूपरेखा है, प्रकाशित नीति नहीं। लॉन्च से पहले अंतिम नीति और प्रक्रिया की पुष्टि आवश्यक है।",
+      "outline": "पुष्टि के लिए सामग्री",
+      "back": "सुरक्षा और नियम पर वापस जाएँ"
     },
     "cookie": {
-      "title": "कुकी की प्राथमिकताएँ तय करें",
-      "intro": "इस प्रीव्यू के लिए अपनी प्राथमिकताएँ चुनें। इस संस्करण में एनालिटिक्स या विज्ञापन ट्रैकिंग नहीं है।",
+      "title": "आपकी कुकी प्राथमिकताएँ",
+      "intro": "इस प्रीव्यू के लिए अपनी प्राथमिकताएँ चुनें। इसमें कोई विश्लेषण या विज्ञापन ट्रैकर नहीं है।",
       "essential": "ज़रूरी प्राथमिकताएँ",
-      "essentialText": "आपकी चुनी हुई भाषा और सेटिंग याद रखता है।",
-      "always": "हर समय उपलब्ध",
+      "essentialText": "आपकी चुनी हुई भाषा और प्राथमिकताएँ याद रखता है।",
+      "always": "हमेशा उपलब्ध",
       "analytics": "वैकल्पिक विश्लेषण",
-      "analyticsText": "भविष्य की एनालिटिक्स सेटिंग आज़माएँ। अभी इससे कोई एनालिटिक्स सेवा जुड़ी नहीं है।",
+      "analyticsText": "भविष्य के विश्लेषण के लिए उदाहरण विकल्प। कोई विश्लेषण सेवा नहीं जुड़ी है।",
       "save": "प्राथमिकताएँ सहेजें",
       "reject": "केवल ज़रूरी",
-      "note": "लोकल स्टोरेज उपलब्ध होने पर आपकी पसंद इसी ब्राउज़र में रहेगी। कुकी की अंतिम श्रेणियों और सहमति की ज़रूरतों की पुष्टि बाकी है।",
-      "saved": "इस प्रीव्यू के लिए आपकी पसंद सेव हो गई है।"
+      "note": "जहाँ स्थानीय स्टोरेज उपलब्ध है, प्राथमिकताएँ इसी ब्राउज़र में रहेंगी। अंतिम कुकी श्रेणियों और सहमति की आवश्यकताओं की पुष्टि बाकी है।",
+      "saved": "आपकी प्रीव्यू प्राथमिकताएँ सहेज ली गई हैं।"
     }
   }
 }

@@ -10,10 +10,9 @@ function alignProductSlots(){
   probe.setAttribute('aria-hidden','true');probe.inert=true;
   Object.assign(probe.style,{position:'fixed',left:'0',top:'-99999px',width:width+'px',height:'auto',minHeight:'0',maxHeight:'none',visibility:'hidden',pointerEvents:'none'});
   element.parentElement.appendChild(probe);
-  const referenceHeight=probe.getBoundingClientRect().height;probe.remove();
-  const height=Math.max(referenceHeight,element.getBoundingClientRect().height);
+  const height=probe.getBoundingClientRect().height,referenceScrollHeight=probe.scrollHeight;probe.remove();
   element.style.height=height+'px';element.style.minHeight=height+'px';
-  if(element.scrollHeight>height+2)issues.push({selector:element.tagName+'.'+element.className,text:element.textContent,referenceHeight:height,actualHeight:element.scrollHeight});
+  if(element.scrollHeight>referenceScrollHeight+2)issues.push({selector:element.tagName+'.'+element.className,text:element.textContent,referenceHeight:height,actualHeight:element.scrollHeight});
  }
  reserve($('.entity-name'),'Chivalyouth Technology PTE.LTD.');
  reserve($('.entity-address'),'Registered office: 65 CHULIA STREET #38-02/03 OCBC CENTRE, SINGAPORE 049513',$('.entity-address')?.parentElement.clientWidth);
