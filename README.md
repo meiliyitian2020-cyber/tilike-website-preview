@@ -19,7 +19,8 @@ python -m http.server 4318 --directory dist
 ## 可修改配置
 
 - `brand-config.json`：本产品主体、地址、邮箱、目的链接、品牌色参考。
-- `product-copy.json`：四种语言的全部展示文案，逐项复制 Ola 第 19 版，只替换产品名及邮箱。`verify.py` 强制验证与母版一致。
+- `product-copy.json`：四种语言的展示文案。以现有 TiLike 内容为基础重新表达，保留标准导航、协议名称和标题标签。
+- `brand/review-copy.json`：四语政策提纲、下载和充值提示。
 - `brand-paint.py`：实际使用的全站颜色映射及非布局装饰。
 - `placeholder-slots.json`：首屏及三个场景资源槽位。首屏桌面 1600×900、手机 900×1600，场景 720×1280。
 - `brand/`：真实横版深浅 Logo、经官方页面核验的 icon。保持等比，未重画品牌。

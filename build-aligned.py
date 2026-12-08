@@ -8,6 +8,7 @@ source=(root/'baseline/index.html').read_text('utf-8')
 assert hashlib.sha256((root/'baseline/index.html').read_bytes()).hexdigest()==(root/'baseline/SHA256').read_text('utf-8').strip(),'Pinned v19 template changed'
 config=json.loads((root/'brand-config.json').read_text('utf-8'))
 product_copy=json.loads((root/'product-copy.json').read_text('utf-8'))
+review_copy=json.loads((root/'brand/review-copy.json').read_text('utf-8'))
 out=root/'dist'; assets=out/'assets'; assets.mkdir(parents=True,exist_ok=True)
 def js_object(text,name):
  start=text.index('const '+name+'=')+len('const '+name+'=')
@@ -27,6 +28,13 @@ for lang,t in content.items():
  reference[lang]['home']['scenes']=copy.deepcopy(t['home']['scenes'])
 page=replace_object(source,'CONTENT',content);page=rebrand(page)
 page=replace_object(page,'LINKS',config['links'])
+page=replace_object(page,'OUTLINES',review_copy['outlines'])
+download_copy=json.dumps(review_copy['download'],ensure_ascii=False)
+page=re.sub(r'^function downloadCopy\(\).*$',lambda _: 'const DOWNLOAD_COPY='+download_copy+';\nfunction downloadCopy(){return DOWNLOAD_COPY[lang];}',page,flags=re.M)
+default_title=re.sub(r'<[^>]+>',' ',content['en']['home']['title']).split()
+page=re.sub(r'<title>[^<]*</title>',lambda _: '<title>TiLike — '+html.escape(' '.join(default_title))+'</title>',page,count=1)
+page=re.sub(r'^<meta name="description"[^>]*>',lambda _: '<meta name="description" content="Meet friends on TiLike, watch live streams and get together in group video or voice rooms.">',page,count=1,flags=re.M)
+page=re.sub(r"'TiLike — '\+\(lang==='zh'[^\n]+?\)(?=:\(data\(\)\.nav)",lambda _: "'TiLike — '+data().home.title.replace(/<[^>]+>/g,' ').replace(/\\s+/g,' ').trim()",page)
 policies={}
 for key in ['terms','privacy','children']:
  body=json.loads((root/'sources'/f'{key}-policy.json').read_text('utf-8'))['data']['acticle_content']
@@ -81,7 +89,7 @@ for statement in ('clearHomeAdvance();','scheduleHomeAdvance();','homeVideoLapCo
 assert not re.search(r'autoNextTimer|homeVideoLapComplete|scheduleHomeAdvance|AUTO_ADVANCE_PAUSED|clearHomeAdvance',page)
 page=page.replace("if(action==='preview-download'){toast(downloadCopy().note);return;}","if(action==='preview-download'){const destination=LINKS[event.target.closest('[data-channel]').dataset.channel];if(destination){window.location.assign(destination);}else{toast(downloadCopy().note);}return;}")
 pending="""
-document.addEventListener('click',event=>{const a=event.target.closest('a');if(a&&a.getAttribute('href')===''){event.preventDefault();toast(({zh:'TiLike 网页充值地址待配置，本评审版尚未接通支付服务。',en:'TiLike web recharge is not configured. No payment service is connected.',hi:'TiLike वेब रिचार्ज कॉन्फ़िगर नहीं है। भुगतान सेवा कनेक्ट नहीं है।',id:'Isi ulang web TiLike belum dikonfigurasi. Layanan pembayaran belum terhubung.'})[lang]);}});
+document.addEventListener('click',event=>{const a=event.target.closest('a');if(a&&a.getAttribute('href')===''){event.preventDefault();toast(downloadCopy().recharge);}});
 """
 slot_reference=json.dumps(reference,ensure_ascii=False).replace('Ola Party','TiLike Go')
 slot_script='const ALIGN_REFERENCE='+rebrand(slot_reference)+';\n'+(root/'alignment-slots.js').read_text('utf-8')

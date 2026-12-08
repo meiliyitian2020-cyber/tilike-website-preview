@@ -17,13 +17,13 @@ for lang,c in obj(page,'CONTENT').items():
  assert expected['scene_ids']==['voice','live','games']
  assert [s['icon'] for s in c['home']['scenes']]==['voice','live','gamepad']
  assert all(s['image'].startswith('placeholder-') for s in c['home']['scenes'])
- # The store-verified homepage updates only the introduction and feature scenes.
- master=json.loads(json.dumps(obj(baseline,'CONTENT')[lang],ensure_ascii=False).replace('Ola Party','TiLike').replace('OlaParty','TiLike').replace('olapartyservice@gmail.com','tilikecs@gmail.com'))
- current=json.loads(json.dumps(c))
- for collection in [master,current]:
-  collection['home'].pop('scenes')
-  collection['home'].pop('description')
- assert current==master,lang+' display copy diverged from v19'
+ master=obj(baseline,'CONTENT')[lang]
+ assert c['nav']==master['nav'],lang+' standard navigation labels changed'
+ assert [row[0] for row in c['faqs']]==[row[0] for row in master['faqs']]
+ for key in ['terms','privacy','children','community','bullying','cookies','law']:
+  assert c['footer'][key]==master['footer'][key],(lang,key)
+ for section,key in [('home','title'),('home','downloadTitle'),('footer','tagline'),('about','title'),('about','heading'),('help','title'),('safety','title'),('safety','heading'),('contact','title')]:
+  assert re.findall(r'<[^>]+>',c[section][key])==re.findall(r'<[^>]+>',master[section][key]),(lang,section,key)
 assert [tab[0] for tab in obj(page,'HELP_TABS')]==['all','account','login','payment','safety']
 assert obj(page,'HELP_TAB_LABELS')['zh']==['全部问题','账号','登录','钱包功能','举报']
 assert 'scheduleHomeAdvance' not in page
