@@ -37,6 +37,22 @@
         720,
         1280
       ]
+    },
+    {
+      "slot": "gifts",
+      "file": "placeholder-scene-6.svg",
+      "canvas": [
+        720,
+        1280
+      ]
+    },
+    {
+      "slot": "messages",
+      "file": "placeholder-scene-7.svg",
+      "canvas": [
+        720,
+        1280
+      ]
     }
   ]
 }

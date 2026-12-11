@@ -6,6 +6,8 @@
   "scene_ids": [
     "voice",
     "live",
-    "games"
+    "games",
+    "gifts",
+    "messages"
   ]
 }

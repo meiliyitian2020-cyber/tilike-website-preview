@@ -20,6 +20,7 @@ reference,_,_=js_object(source,'CONTENT')
 content=copy.deepcopy(product_copy)
 scene_ids=[scene['id'] for scene in content['en']['home']['scenes']]
 slot_numbers={scene['id']:i for i,scene in enumerate(reference['en']['home']['scenes'],1)}
+slot_numbers.update(gifts=6,messages=7)
 for lang,t in content.items():
  for scene in t['home']['scenes']:
   scene['source']=f"placeholder-scene-{slot_numbers[scene['id']]}.svg"
@@ -93,7 +94,13 @@ page=page[:start]+help_navigation+page[end:]
 page=page.replace('helpCategory=category.dataset.category;',
                   'activeHelpTab=category.dataset.category;helpCategory=HELP_TABS.find(([key])=>key===activeHelpTab)[1];')
 gamepad='<path d="M7.5 7h9a4 4 0 0 1 3.8 2.7l1.2 3.5a2.7 2.7 0 0 1-4.5 2.8l-2-2H9l-2 2a2.7 2.7 0 0 1-4.5-2.8l1.2-3.5A4 4 0 0 1 7.5 7Z"/><path d="M8 9.5v4m-2-2h4m5.5-.5h.01m2 1.5h.01"/>'
-page=page.replace('const icons={\n','const icons={\ngamepad:'+json.dumps(gamepad)+',\n',1)
+new_icons={
+ 'gamepad':gamepad,
+ 'gift':'<path d="M3 8h18v4H3zM5 12v8h14v-8M12 8v12M12 8H8a2.5 2.5 0 1 1 2.2-3.7L12 8zm0 0h4a2.5 2.5 0 1 0-2.2-3.7L12 8z"/>',
+ 'message':'<path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM8 10.5h.01m4 0h.01m4 0h.01"/>',
+}
+icon_entries=''.join(f'{name}:{json.dumps(svg)},\n' for name,svg in new_icons.items())
+page=page.replace('const icons={\n','const icons={\n'+icon_entries,1)
 page=paint['paint_styles'](page)
 page=re.sub(r'function sceneBackground\(\)\{[^\n]*',lambda _:paint['SCENE'],page)
 page=page.replace('name="theme-color" content="#146d58"','name="theme-color" content="#007b64"')
@@ -114,7 +121,7 @@ if '--standalone' in sys.argv:
   data=base64.b64encode(file.read_bytes()).decode('ascii')
   embedded[uri]=f'data:{mime_types[file.suffix]};base64,{data}'
  standalone=asset_pattern.sub(lambda match:embedded[match[0]],page)
- (root/'TiLike-本地-更改顶部导航项.html').write_text(standalone,'utf-8')
+ (root/'TiLike-本地-五个功能模块.html').write_text(standalone,'utf-8')
 (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n','utf-8')
 (root/'tests/check-script.js').write_text('\n'.join(re.findall(r'<script[^>]*>(.*?)</script>',page,re.S)),'utf-8')
 (root/'placeholder-slots.json').write_text(json.dumps({'heroDesktop':{'file':'placeholder-hero-desktop.svg','canvas':[1600,900]},'heroMobile':{'file':'placeholder-hero-mobile.svg','canvas':[900,1600]},'scenes':slots},ensure_ascii=False,indent=2),'utf-8')

@@ -15,27 +15,43 @@
       "scenes": [
         {
           "id": "voice",
-          "title": "Chat in voice rooms",
-          "description": "Join group voice rooms and chat with friends around the world.",
+          "title": "Voice Rooms",
+          "description": "Drop into a voice room and share a bit of your day with friends around the world.",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "Live interaction",
-          "description": "Watch live streams and join real-time discussions with hosts and room members.",
+          "title": "Live Chat",
+          "description": "Watch a live stream and join the conversation with the host and others in the room.",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
           "id": "games",
-          "title": "Game parties",
-          "description": "Join a game party to chat and play board games with friends.",
+          "title": "Game Parties",
+          "description": "Meet friends at a game party for board games and a chat.",
           "image": "social-scene-03.png",
           "icon": "gamepad",
           "source": "印度-英文 1.png"
+        },
+        {
+          "id": "gifts",
+          "title": "Personalized Gifts",
+          "description": "Send a personalized gift in a room to give a friend a little surprise.",
+          "image": "placeholder-scene-6.svg",
+          "icon": "gift",
+          "source": "placeholder-scene-6.svg"
+        },
+        {
+          "id": "messages",
+          "title": "Direct Messages",
+          "description": "Want to talk one-on-one? Send a friend a message or an emoji.",
+          "image": "placeholder-scene-7.svg",
+          "icon": "message",
+          "source": "placeholder-scene-7.svg"
         }
       ],
       "downloadTitle": "There’s a hello<br>waiting for you.",
@@ -251,7 +267,7 @@
         {
           "id": "voice",
           "title": "语音房畅聊",
-          "description": "加入群组语音房，和各地的朋友一起聊天。",
+          "description": "进语音房找人聊聊，和世界各地的朋友分享日常。",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
@@ -259,7 +275,7 @@
         {
           "id": "live",
           "title": "直播互动",
-          "description": "观看直播，与主播和房间成员实时互动、参与讨论。",
+          "description": "看直播时，和主播及房间里的其他观众一起聊。",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
@@ -267,10 +283,26 @@
         {
           "id": "games",
           "title": "游戏派对",
-          "description": "加入游戏派对，和朋友边聊边玩桌游。",
+          "description": "约上朋友进游戏派对，边聊边玩桌游。",
           "image": "social-scene-03.png",
           "icon": "gamepad",
           "source": "印度-英文 1.png"
+        },
+        {
+          "id": "gifts",
+          "title": "个性礼物",
+          "description": "在房间里送一份个性礼物，给朋友一个小惊喜。",
+          "image": "placeholder-scene-6.svg",
+          "icon": "gift",
+          "source": "placeholder-scene-6.svg"
+        },
+        {
+          "id": "messages",
+          "title": "私聊消息",
+          "description": "想单独聊几句，就给朋友发条消息或一个表情。",
+          "image": "placeholder-scene-7.svg",
+          "icon": "message",
+          "source": "placeholder-scene-7.svg"
         }
       ],
       "downloadTitle": "一句你好，<br>开启下一次相遇。",
@@ -485,27 +517,43 @@
       "scenes": [
         {
           "id": "voice",
-          "title": "Obrolan ruang suara",
-          "description": "Masuk ke ruang suara grup dan mengobrol dengan teman dari berbagai negara.",
+          "title": "Ruang Suara",
+          "description": "Mampir ke ruang suara dan ceritakan keseharianmu ke teman dari berbagai negara.",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "Interaksi siaran langsung",
-          "description": "Tonton siaran langsung dan ikut berdiskusi dengan host serta anggota ruang.",
+          "title": "Obrolan Live",
+          "description": "Sambil nonton live, ikut ngobrol dengan host dan orang lain di ruangan.",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
         },
         {
           "id": "games",
-          "title": "Pesta gim",
-          "description": "Ikut pesta gim untuk mengobrol dan bermain permainan papan bersama teman.",
+          "title": "Pesta Gim",
+          "description": "Ajak teman ke pesta gim untuk main permainan papan sambil ngobrol.",
           "image": "social-scene-03.png",
           "icon": "gamepad",
           "source": "印度-英文 1.png"
+        },
+        {
+          "id": "gifts",
+          "title": "Hadiah Personal",
+          "description": "Kirim hadiah personal di ruangan dan beri teman kejutan kecil.",
+          "image": "placeholder-scene-6.svg",
+          "icon": "gift",
+          "source": "placeholder-scene-6.svg"
+        },
+        {
+          "id": "messages",
+          "title": "Pesan Pribadi",
+          "description": "Mau ngobrol berdua? Kirim pesan atau emoji ke teman.",
+          "image": "placeholder-scene-7.svg",
+          "icon": "message",
+          "source": "placeholder-scene-7.svg"
         }
       ],
       "downloadTitle": "Ada sapaan<br>yang menunggumu.",
@@ -720,16 +768,16 @@
       "scenes": [
         {
           "id": "voice",
-          "title": "वॉइस रूम में बातें करें",
-          "description": "ग्रुप वॉइस रूम में शामिल हों और दुनिया भर के दोस्तों से बात करें।",
+          "title": "वॉइस रूम",
+          "description": "वॉइस रूम में आएँ और दुनिया भर के दोस्तों से अपने दिन की बातें करें।",
           "image": "social-scene-02.png",
           "icon": "voice",
           "source": "印度-英文 2.png"
         },
         {
           "id": "live",
-          "title": "लाइव बातचीत",
-          "description": "लाइव स्ट्रीम देखें और होस्ट व रूम के सदस्यों से उसी समय बातचीत करें।",
+          "title": "लाइव चैट",
+          "description": "लाइव देखते हुए होस्ट और रूम में मौजूद लोगों से बात करें।",
           "image": "social-scene-01.png",
           "icon": "live",
           "source": "印度-英文 3.png"
@@ -737,10 +785,26 @@
         {
           "id": "games",
           "title": "गेम पार्टी",
-          "description": "गेम पार्टी में शामिल हों और दोस्तों के साथ बातें करते हुए बोर्ड गेम खेलें।",
+          "description": "दोस्तों के साथ गेम पार्टी में बोर्ड गेम खेलें और गपशप करें।",
           "image": "social-scene-03.png",
           "icon": "gamepad",
           "source": "印度-英文 1.png"
+        },
+        {
+          "id": "gifts",
+          "title": "ख़ास गिफ़्ट",
+          "description": "रूम में किसी दोस्त को उसके लिए चुना हुआ ख़ास गिफ़्ट भेजकर सरप्राइज़ दें।",
+          "image": "placeholder-scene-6.svg",
+          "icon": "gift",
+          "source": "placeholder-scene-6.svg"
+        },
+        {
+          "id": "messages",
+          "title": "निजी संदेश",
+          "description": "अलग से बात करनी है? दोस्त को संदेश या इमोजी भेजें।",
+          "image": "placeholder-scene-7.svg",
+          "icon": "message",
+          "source": "placeholder-scene-7.svg"
         }
       ],
       "downloadTitle": "एक नया हैलो<br>आपके इंतज़ार में है।",

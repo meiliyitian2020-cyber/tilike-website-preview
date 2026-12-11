@@ -14,8 +14,8 @@ assert re.search(r'const DOWNLOAD_CHANNELS=.*?;',page)[0]==re.search(r'const DOW
 assert list(obj(page,'CONTENT'))==list(obj(baseline,'CONTENT'))
 for lang,c in obj(page,'CONTENT').items():
  assert [s['id'] for s in c['home']['scenes']]==expected['scene_ids']
- assert expected['scene_ids']==['voice','live','games']
- assert [s['icon'] for s in c['home']['scenes']]==['voice','live','gamepad']
+ assert expected['scene_ids']==['voice','live','games','gifts','messages']
+ assert [s['icon'] for s in c['home']['scenes']]==['voice','live','gamepad','gift','message']
  assert all(s['image'].startswith('placeholder-') for s in c['home']['scenes'])
  # Homepage features and the five approved copy groups differ from the template.
  master=json.loads(json.dumps(obj(baseline,'CONTENT')[lang],ensure_ascii=False).replace('Ola Party','TiLike').replace('OlaParty','TiLike').replace('olapartyservice@gmail.com','tilikecs@gmail.com'))
@@ -43,4 +43,4 @@ assert not re.search(r'<script[^>]+src=["\']https?://',page)
 assert obj(page,'LINKS')['google'].endswith('id=com.party.tilive')
 assert not obj(page,'LINKS')['recharge']
 assert all('TiLike' in obj(page,'POLICIES')[k] or 'Tilike' in obj(page,'POLICIES')[k] for k in ['terms','privacy','children'])
-print('PASS: pinned baseline, four languages, three feature scenes, updated help tabs, manual scrolling and valid local assets.')
+print('PASS: pinned baseline, four languages, five feature scenes, updated help tabs, manual scrolling and valid local assets.')
