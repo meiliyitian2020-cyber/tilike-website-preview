@@ -59,8 +59,8 @@ slots=[]
 for s in content['en']['home']['scenes']:
  i=slot_numbers[s['id']]
  name=f'placeholder-scene-{i}.svg';asset_map[s['image']]=placeholder(name,720,1280,'功能素材待替换 / Feature media pending');slots.append({'slot':s['id'],'file':name,'canvas':[720,1280]})
-shutil.copy2(root/'brand/about-live.png',assets/'about-live.png')
-asset_map['p1_youngs-38ed979a0c.png']='assets/about-live.png'
+shutil.copy2(root/'brand/about-live.png',assets/'about-live-mint.png')
+asset_map['p1_youngs-38ed979a0c.png']='assets/about-live-mint.png'
 placeholder('placeholder-hero-desktop.svg',1600,900,'首屏素材待替换 / Hero media pending')
 placeholder('placeholder-hero-mobile.svg',900,1600,'首屏素材待替换 / Hero media pending')
 paint=runpy.run_path(str(root/'brand-paint.py'))

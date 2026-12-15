@@ -434,7 +434,7 @@ const ASSETS={
   "placeholder-scene-4.svg": "assets/placeholder-scene-4.svg",
   "placeholder-scene-6.svg": "assets/placeholder-scene-6.svg",
   "placeholder-scene-7.svg": "assets/placeholder-scene-7.svg",
-  "about-live.png": "assets/about-live.png",
+  "about-live-mint.png": "assets/about-live-mint.png",
   "brand-background.svg": "assets/brand-background.svg"
 };
 const LINKS={
@@ -1847,7 +1847,7 @@ function syncHeroVideo(){
 function showDownload(){openDialog(`<div class="dialog-title"><h2 id="dialog-heading">${downloadCopy().all}</h2>${closeButton()}</div><div class="all-channel-grid">${DOWNLOAD_CHANNELS.map(([key])=>channelBadge(key)).join('')}</div>`);}
 function downloadBand(){const h=data().home;return `<section class="download-band" id="download"><div class="wrap"><div><h2>${h.downloadTitle}</h2><p>${h.downloadText}</p></div><div>${stores()}</div></div></section>`;}
 function intro(title,text,eyebrow){return `<section class="page-intro"><div class="wrap"><div class="breadcrumb">${link('home',data().nav.home)}<span>/</span><span>${data().nav[activePage]||data().nav.safety}</span></div><div class="eyebrow">${eyebrow}</div><h1>${title}</h1><p>${text}</p></div></section>`;}
-function aboutPage(){const a=data().about;return intro(a.title,a.intro,a.eyebrow)+`<section class="page-body"><div class="wrap"><div class="about-grid"><div class="about-copy"><h2>${a.heading}</h2>${a.paragraphs.map(p=>`<p>${p}</p>`).join('')}</div><div class="about-art">${img('about-live.png','Friends on TiLike')}</div></div><div class="about-values">${a.values.map(([title,text],i)=>`<article>${icon(['people','live','shield'][i])}<h3>${title}</h3><p>${text}</p></article>`).join('')}</div></div></section>`+downloadBand();}
+function aboutPage(){const a=data().about;return intro(a.title,a.intro,a.eyebrow)+`<section class="page-body"><div class="wrap"><div class="about-grid"><div class="about-copy"><h2>${a.heading}</h2>${a.paragraphs.map(p=>`<p>${p}</p>`).join('')}</div><div class="about-art">${img('about-live-mint.png','Friends on TiLike')}</div></div><div class="about-values">${a.values.map(([title,text],i)=>`<article>${icon(['people','live','shield'][i])}<h3>${title}</h3><p>${text}</p></article>`).join('')}</div></div></section>`+downloadBand();}
 const HELP_TABS=[["all","all","help"],["account","account","account"],["login","account","login"],["payment","payment","wallet"],["safety","safety","report"]];
 const HELP_TAB_LABELS={"zh":["全部问题","账号","登录","钱包功能","举报"],"en":["All Questions","Account","Login","Wallet Features","Report"],"id":["Semua pertanyaan","Akun","Masuk","Fitur dompet","Laporkan"],"hi":["सभी सवाल","खाता","लॉग इन","वॉलेट की सुविधाएँ","रिपोर्ट करें"]};
 const HELP_TAB_ICONS={"login":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 4h6a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-6M4 12h12m-4-4 4 4-4 4\"/></svg>","report":"<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v6m0 4h.01\"/></svg>"};
