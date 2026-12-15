@@ -141,9 +141,15 @@ page=page.replace(" if(action==='cookies'){showCookies();return;}", ''' if(ancho
  if(action==='cookies'){showCookies();return;}''',1)
 page=page.replace("storage.set('tilike-preview-cookies',JSON.stringify(", "storage.set(cookieChoiceKey,JSON.stringify(",1)
 page=page.replace('</style>',(root/'brand/cookie-review.css').read_text('utf-8')+'</style>',1)
+# Center short mobile rows while keeping both ends reachable on overflow.
+mobile_nav='overflow-x:auto;justify-content:flex-start;scrollbar-width:none'
+assert page.count(mobile_nav)==1
+page=page.replace(mobile_nav,'overflow-x:auto;justify-content:flex-start;justify-content:safe center;scrollbar-width:none')
 assert not re.search(r'Ola Party|Infriends|olaparty\.com|com.live.party|HAGO SINGAPORE|PASIR PANJANG',page,re.I)
 (out/'index.html').write_text(page,'utf-8');(out/'.nojekyll').touch()
-if '--standalone' in sys.argv:
+standalone_name=('TiLike-本地-修正首页导航间距.html' if '--standalone-navigation' in sys.argv
+                 else 'TiLike-本地-五个功能模块.html' if '--standalone' in sys.argv else None)
+if standalone_name:
  asset_pattern=re.compile(r'assets/[\w.-]+\.(?:png|svg|ttf)\b')
  mime_types={'.png':'image/png','.svg':'image/svg+xml','.ttf':'font/ttf'}
  embedded={}
@@ -152,7 +158,7 @@ if '--standalone' in sys.argv:
   data=base64.b64encode(file.read_bytes()).decode('ascii')
   embedded[uri]=f'data:{mime_types[file.suffix]};base64,{data}'
  standalone=asset_pattern.sub(lambda match:embedded[match[0]],page)
- (root/'TiLike-本地-五个功能模块.html').write_text(standalone,'utf-8')
+ (root/standalone_name).write_text(standalone,'utf-8')
 (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n','utf-8')
 (root/'tests/check-script.js').write_text('\n'.join(re.findall(r'<script[^>]*>(.*?)</script>',page,re.S)),'utf-8')
 (root/'placeholder-slots.json').write_text(json.dumps({'heroDesktop':{'file':'placeholder-hero-desktop.svg','canvas':[1600,900]},'heroMobile':{'file':'placeholder-hero-mobile.svg','canvas':[900,1600]},'scenes':slots},ensure_ascii=False,indent=2),'utf-8')
