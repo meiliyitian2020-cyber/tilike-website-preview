@@ -21,6 +21,8 @@ for lang,c in obj(page,'CONTENT').items():
  master=json.loads(json.dumps(obj(baseline,'CONTENT')[lang],ensure_ascii=False).replace('Ola Party','TiLike').replace('OlaParty','TiLike').replace('olapartyservice@gmail.com','tilikecs@gmail.com'))
  current=json.loads(json.dumps(c))
  for collection in [master,current]:
+  collection.pop('cookie')
+  collection['policyDescriptions'].pop('cookies')
   collection['home'].pop('scenes')
   collection['home'].pop('description')
   collection['home'].pop('downloadTitle')
@@ -43,4 +45,11 @@ assert not re.search(r'<script[^>]+src=["\']https?://',page)
 assert obj(page,'LINKS')['google'].endswith('id=com.party.tilive')
 assert not obj(page,'LINKS')['recharge']
 assert all('TiLike' in obj(page,'POLICIES')[k] or 'Tilike' in obj(page,'POLICIES')[k] for k in ['terms','privacy','children'])
+article=obj(page,'COOKIE_REVIEW_DOCUMENT')
+assert article==(root/'brand/cookie-policy.html').read_text('utf-8').strip()
+assert '<strong>TiLike Cookie Policy</strong>' in article
+assert len(re.findall(r'<section\b',article))==11
+assert [len(re.findall(r'<tr\b',table))-1 for table in re.findall(r'<table\b.*?</table>',article)]==[5,2,2,1,3]
+assert article.count('href="#/policy/privacy"')==2
+assert 'cookies' not in obj(page,'OUTLINES')
 print('PASS: pinned baseline, four languages, five feature scenes, updated help tabs, manual scrolling and valid local assets.')

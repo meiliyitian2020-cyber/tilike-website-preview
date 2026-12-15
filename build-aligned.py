@@ -18,6 +18,10 @@ def rebrand(s):
  return s.replace('Ola Party','TiLike').replace('OlaParty','TiLike').replace('olapartyservice@gmail.com',config['links']['email']).replace('HAGO SINGAPORE PTE. LTD.',config['entity']).replace('30 PASIR PANJANG ROAD #15-31A MAPLETREE BUSINESS CITY SINGAPORE 117440',config['address']).replace('ola-preview-','tilike-preview-')
 reference,_,_=js_object(source,'CONTENT')
 content=copy.deepcopy(product_copy)
+cookie_copy=json.loads((root/'brand/cookie-copy.json').read_text('utf-8'))
+for lang,t in content.items():
+ t['cookie']=cookie_copy[lang]['cookie']
+ t['policyDescriptions']['cookies']=cookie_copy[lang]['description']
 scene_ids=[scene['id'] for scene in content['en']['home']['scenes']]
 slot_numbers={scene['id']:i for i,scene in enumerate(reference['en']['home']['scenes'],1)}
 slot_numbers.update(gifts=6,messages=7)
@@ -110,6 +114,33 @@ for key,uri in asset_map.items():
  if key!=name:page=page.replace(key,name)
 assert [paint['TOKEN'].sub('<color>',x) for x in re.findall(r'<style[^>]*>(.*?)</style>',source,re.S)]==[paint['TOKEN'].sub('<color>',x) for x in re.findall(r'<style[^>]*>(.*?)</style>',page,re.S)]
 assert [s['id'] for s in content['en']['home']['scenes']]==[s['id'] for s in reference['en']['home']['scenes']]
+# Reuse the approved Cookie article and preferences without replacing the policy layout.
+cookie_article=(root/'brand/cookie-policy.html').read_text('utf-8').strip()
+outlines,_,_=js_object(page,'OUTLINES')
+del outlines['cookies']
+page=replace_object(page,'OUTLINES',outlines)
+page=page.replace('const OUTLINES=', 'const COOKIE_REVIEW_DOCUMENT='+json.dumps(cookie_article,ensure_ascii=False)+';\nconst OUTLINES=',1)
+page=page.replace('const body=current?', 'const body=key===\'cookies\'?COOKIE_REVIEW_DOCUMENT+`<p class="draft-link"><button type="button" class="button secondary" data-action="cookies">${t.footer.settings}${icon(\'cookie\')}</button></p>`:current?',1)
+old_cookie_action=page.index("${key==='cookies'?")
+old_cookie_end=page.index("`;return intro",old_cookie_action)
+page=page[:old_cookie_action]+page[old_cookie_end:]
+start=page.index('function showCookies()')
+end=page.index("document.addEventListener('change'",start)
+page=page[:start]+(root/'brand/cookie-preferences.js').read_text('utf-8')+page[end:]
+page=page.replace("    if(previous&&previous!==route)$('#main-content').focus({preventScroll:true});",
+                  "    if(previous&&previous!==route)$('#main-content').focus({preventScroll:true});\n    maybePromptCookies();",1)
+page=page.replace(" if(action==='cookies'){showCookies();return;}", ''' if(anchor?.classList.contains('cookie-policy-link')){
+  closeDialog();
+  if(location.hash==='#/policy/cookies'){
+   event.preventDefault();
+   window.scrollTo({top:0,behavior:'instant'});
+   $('#main-content').focus({preventScroll:true});
+  }
+  return;
+ }
+ if(action==='cookies'){showCookies();return;}''',1)
+page=page.replace("storage.set('tilike-preview-cookies',JSON.stringify(", "storage.set(cookieChoiceKey,JSON.stringify(",1)
+page=page.replace('</style>',(root/'brand/cookie-review.css').read_text('utf-8')+'</style>',1)
 assert not re.search(r'Ola Party|Infriends|olaparty\.com|com.live.party|HAGO SINGAPORE|PASIR PANJANG',page,re.I)
 (out/'index.html').write_text(page,'utf-8');(out/'.nojekyll').touch()
 if '--standalone' in sys.argv:
