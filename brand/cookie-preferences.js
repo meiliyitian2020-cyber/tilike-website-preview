@@ -26,4 +26,27 @@ function maybePromptCookies(){
   showCookies();
  }
 }
-function showCookies(){const t=data(),c=t.cookie,saved=readCookieChoice()||{};openDialog(`<div class="dialog-title"><h2 id="dialog-heading">${c.title}</h2>${closeButton()}</div><p>${c.intro} ${link('policy/cookies',escape(t.footer.cookies),'text-link cookie-policy-link')}</p><div class="cookie-option"><div><strong>${c.essential}</strong><p>${c.essentialText}</p></div><small>${c.always}</small></div><label class="cookie-option"><div><strong>${c.analytics}</strong><p>${c.analyticsText}</p></div><input id="analytics-choice" type="checkbox" ${saved.analytics?'checked':''}></label><p class="modal-note">${c.note}</p><div class="modal-actions cookie-actions"><button class="button" type="button" data-action="cookie-reject">${c.reject}</button><button class="button" type="button" data-action="cookie-save">${c.save}</button></div>`);}
+function openCookiePolicy(){
+ const dialog=document.createElement('dialog');
+ dialog.className='modal-shell cookie-reader';
+ dialog.setAttribute('aria-labelledby','cookie-reader-title');
+ dialog.innerHTML=`<div class="dialog-title"><h2 id="cookie-reader-title">${escape(data().footer.cookies)}</h2>${closeButton()}</div>${COOKIE_REVIEW_DOCUMENT}`;
+ dialog.addEventListener('keydown',event=>event.stopPropagation());
+ dialog.addEventListener('click',event=>{
+  if(event.target.closest('[data-action="close-dialog"]')){
+   event.stopPropagation();
+   dialog.close();
+  }else if(event.target.closest('a[href="#/policy/privacy"]')){
+   closeDialog();
+  }
+ });
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+ $('#dialog-root').append(dialog);
+ dialog.showModal();
+}
+function showCookies(){
+ const t=data(),c=t.cookie,saved=readCookieChoice()||{};
+ const label=lang==='zh'?`《${t.footer.cookies}》`:t.footer.cookies;
+ const policy=link('policy/cookies',escape(label),'text-link cookie-policy-link','aria-haspopup="dialog"');
+ const intro=c.intro.includes('{policy}')?c.intro.replace('{policy}',policy):c.intro+' '+policy;
+ openDialog(`<div class="dialog-title"><h2 id="dialog-heading">${c.title}</h2>${closeButton()}</div><p>${intro}</p><div class="cookie-option"><div><strong>${c.essential}</strong><p>${c.essentialText}</p></div><small>${c.always}</small></div><label class="cookie-option"><div><strong>${c.analytics}</strong><p>${c.analyticsText}</p></div><input id="analytics-choice" type="checkbox" ${saved.analytics?'checked':''}></label><p class="modal-note">${c.note}</p><div class="modal-actions cookie-actions"><button class="button" type="button" data-action="cookie-reject">${c.reject}</button><button class="button" type="button" data-action="cookie-save">${c.save}</button></div>`);}

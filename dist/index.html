@@ -393,6 +393,11 @@ body:not(.home-mode) .download-band .more-downloads{color:var(--green)}
 .cookie-actions{align-items:stretch}.cookie-actions .button{flex:1 1 0;min-height:44px}.cookie-policy-link{text-decoration:underline}
 .cookie-policy-document section{margin:1.75rem 0}.cookie-policy-table{overflow-x:auto;margin:1rem 0}.cookie-policy-table table{width:100%;border-collapse:collapse}.cookie-policy-table th,.cookie-policy-table td{border:1px solid var(--line);padding:.65rem;text-align:left;vertical-align:top}.cookie-policy-table th{background:#e9f6f1}
 .cookie-policy-document{min-width:0;overflow-wrap:anywhere}.cookie-policy-table{max-width:100%;min-width:0}.cookie-policy-table table{min-width:34rem}
+.cookie-policy-link{white-space:nowrap}
+dialog.cookie-reader{width:min(800px,calc(100% - 32px));border:0;color:inherit;padding-block:0 24px;overscroll-behavior:contain}
+.cookie-reader::backdrop{background:#0e24334d;backdrop-filter:blur(4px)}
+.cookie-reader>.dialog-title{position:sticky;top:0;background:var(--cream);padding:18px 0;z-index:1}
+.cookie-reader article h2{font-size:1.25em}
 </style>
 </head>
 <body>
@@ -943,7 +948,7 @@ const CONTENT={
     },
     "cookie": {
       "title": "你的 Cookie 偏好",
-      "intro": "设置当前预览的偏好。本版本不包含分析或广告追踪器。",
+      "intro": "我们使用 Cookie 来确保网站正常运行、记住您的偏好，以改善您的体验。您可随时调整设置。了解更多，请参阅{policy}。",
       "essential": "必要偏好",
       "essentialText": "记住所选的语言和偏好设置。",
       "always": "始终可用",
@@ -1914,7 +1919,30 @@ function maybePromptCookies(){
   showCookies();
  }
 }
-function showCookies(){const t=data(),c=t.cookie,saved=readCookieChoice()||{};openDialog(`<div class="dialog-title"><h2 id="dialog-heading">${c.title}</h2>${closeButton()}</div><p>${c.intro} ${link('policy/cookies',escape(t.footer.cookies),'text-link cookie-policy-link')}</p><div class="cookie-option"><div><strong>${c.essential}</strong><p>${c.essentialText}</p></div><small>${c.always}</small></div><label class="cookie-option"><div><strong>${c.analytics}</strong><p>${c.analyticsText}</p></div><input id="analytics-choice" type="checkbox" ${saved.analytics?'checked':''}></label><p class="modal-note">${c.note}</p><div class="modal-actions cookie-actions"><button class="button" type="button" data-action="cookie-reject">${c.reject}</button><button class="button" type="button" data-action="cookie-save">${c.save}</button></div>`);}
+function openCookiePolicy(){
+ const dialog=document.createElement('dialog');
+ dialog.className='modal-shell cookie-reader';
+ dialog.setAttribute('aria-labelledby','cookie-reader-title');
+ dialog.innerHTML=`<div class="dialog-title"><h2 id="cookie-reader-title">${escape(data().footer.cookies)}</h2>${closeButton()}</div>${COOKIE_REVIEW_DOCUMENT}`;
+ dialog.addEventListener('keydown',event=>event.stopPropagation());
+ dialog.addEventListener('click',event=>{
+  if(event.target.closest('[data-action="close-dialog"]')){
+   event.stopPropagation();
+   dialog.close();
+  }else if(event.target.closest('a[href="#/policy/privacy"]')){
+   closeDialog();
+  }
+ });
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+ $('#dialog-root').append(dialog);
+ dialog.showModal();
+}
+function showCookies(){
+ const t=data(),c=t.cookie,saved=readCookieChoice()||{};
+ const label=lang==='zh'?`《${t.footer.cookies}》`:t.footer.cookies;
+ const policy=link('policy/cookies',escape(label),'text-link cookie-policy-link','aria-haspopup="dialog"');
+ const intro=c.intro.includes('{policy}')?c.intro.replace('{policy}',policy):c.intro+' '+policy;
+ openDialog(`<div class="dialog-title"><h2 id="dialog-heading">${c.title}</h2>${closeButton()}</div><p>${intro}</p><div class="cookie-option"><div><strong>${c.essential}</strong><p>${c.essentialText}</p></div><small>${c.always}</small></div><label class="cookie-option"><div><strong>${c.analytics}</strong><p>${c.analyticsText}</p></div><input id="analytics-choice" type="checkbox" ${saved.analytics?'checked':''}></label><p class="modal-note">${c.note}</p><div class="modal-actions cookie-actions"><button class="button" type="button" data-action="cookie-reject">${c.reject}</button><button class="button" type="button" data-action="cookie-save">${c.save}</button></div>`);}
 document.addEventListener('change',event=>{if(event.target.id==='language'){lang=event.target.value;storage.set('tilike-preview-language',lang);render();}});
 document.addEventListener('input',event=>{if(event.target.id==='faq-search'){searchQuery=event.target.value;renderFaq();}});
 document.addEventListener('click',event=>{
@@ -1931,12 +1959,8 @@ document.addEventListener('click',event=>{
  if(action==='preview-download'){const destination=LINKS[event.target.closest('[data-channel]').dataset.channel];if(destination){window.location.assign(destination);}else{toast(downloadCopy().note);}return;}
  if(action==='close-dialog'||(action==='backdrop'&&event.target.classList.contains('dialog-backdrop'))){closeDialog();return;}
  if(anchor?.classList.contains('cookie-policy-link')){
-  closeDialog();
-  if(location.hash==='#/policy/cookies'){
-   event.preventDefault();
-   window.scrollTo({top:0,behavior:'instant'});
-   $('#main-content').focus({preventScroll:true});
-  }
+  event.preventDefault();
+  openCookiePolicy();
   return;
  }
  if(action==='cookies'){showCookies();return;}

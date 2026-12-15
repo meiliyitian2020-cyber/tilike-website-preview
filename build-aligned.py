@@ -134,12 +134,8 @@ page=page[:start]+(root/'brand/cookie-preferences.js').read_text('utf-8')+page[e
 page=page.replace("    if(previous&&previous!==route)$('#main-content').focus({preventScroll:true});",
                   "    if(previous&&previous!==route)$('#main-content').focus({preventScroll:true});\n    maybePromptCookies();",1)
 page=page.replace(" if(action==='cookies'){showCookies();return;}", ''' if(anchor?.classList.contains('cookie-policy-link')){
-  closeDialog();
-  if(location.hash==='#/policy/cookies'){
-   event.preventDefault();
-   window.scrollTo({top:0,behavior:'instant'});
-   $('#main-content').focus({preventScroll:true});
-  }
+  event.preventDefault();
+  openCookiePolicy();
   return;
  }
  if(action==='cookies'){showCookies();return;}''',1)

@@ -18,7 +18,7 @@
   "zh": {
     "cookie": {
       "title": "你的 Cookie 偏好",
-      "intro": "设置当前预览的偏好。本版本不包含分析或广告追踪器。",
+      "intro": "我们使用 Cookie 来确保网站正常运行、记住您的偏好，以改善您的体验。您可随时调整设置。了解更多，请参阅{policy}。",
       "essential": "必要偏好",
       "essentialText": "记住所选的语言和偏好设置。",
       "always": "始终可用",
