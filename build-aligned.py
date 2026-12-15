@@ -59,7 +59,8 @@ slots=[]
 for s in content['en']['home']['scenes']:
  i=slot_numbers[s['id']]
  name=f'placeholder-scene-{i}.svg';asset_map[s['image']]=placeholder(name,720,1280,'功能素材待替换 / Feature media pending');slots.append({'slot':s['id'],'file':name,'canvas':[720,1280]})
-asset_map['p1_youngs-38ed979a0c.png']=placeholder('placeholder-about.svg',822,756,'介绍素材待替换 / About media pending')
+shutil.copy2(root/'brand/about-voice.png',assets/'about-voice.png')
+asset_map['p1_youngs-38ed979a0c.png']='assets/about-voice.png'
 placeholder('placeholder-hero-desktop.svg',1600,900,'首屏素材待替换 / Hero media pending')
 placeholder('placeholder-hero-mobile.svg',900,1600,'首屏素材待替换 / Hero media pending')
 paint=runpy.run_path(str(root/'brand-paint.py'))
@@ -114,6 +115,9 @@ for key,uri in asset_map.items():
  if key!=name:page=page.replace(key,name)
 assert [paint['TOKEN'].sub('<color>',x) for x in re.findall(r'<style[^>]*>(.*?)</style>',source,re.S)]==[paint['TOKEN'].sub('<color>',x) for x in re.findall(r'<style[^>]*>(.*?)</style>',page,re.S)]
 assert [s['id'] for s in content['en']['home']['scenes']]==[s['id'] for s in reference['en']['home']['scenes']]
+# Keep the existing image slot and let the transparent portrait blend into the page.
+page, count = re.subn(r'(\.about-art\{position:relative;)background:[^;]+;border-radius:30px;(padding:40px 20px 0);overflow:hidden}', r'\1\2}', page)
+assert count == 1, 'About image slot changed'
 # Reuse the approved Cookie article and preferences without replacing the policy layout.
 cookie_article=(root/'brand/cookie-policy.html').read_text('utf-8').strip()
 outlines,_,_=js_object(page,'OUTLINES')
