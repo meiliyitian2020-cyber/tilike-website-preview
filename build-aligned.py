@@ -139,7 +139,14 @@ page=page.replace(" if(action==='cookies'){showCookies();return;}", ''' if(ancho
   openCookiePolicy();
   return;
  }
- if(action==='cookies'){showCookies();return;}''',1)
+ if(action==='cookies'){
+  cookieOpener=event.target.closest('[data-action="cookies"]');
+  setMobileMenu(false);
+  showCookies();
+  $('#cookie-preferences .cookie-toggle').focus({preventScroll:true});
+  return;
+ }''',1)
+page=page.replace('closeDialog();toast(data().cookie.saved);','closeCookiePanel();toast(data().cookie.saved);',1)
 page=page.replace("storage.set('tilike-preview-cookies',JSON.stringify(", "storage.set(cookieChoiceKey,JSON.stringify(",1)
 page=page.replace('</style>',(root/'brand/cookie-review.css').read_text('utf-8')+'</style>',1)
 # Center short mobile rows while keeping both ends reachable on overflow.
@@ -148,7 +155,8 @@ assert page.count(mobile_nav)==1
 page=page.replace(mobile_nav,'overflow-x:auto;justify-content:flex-start;justify-content:safe center;scrollbar-width:none')
 assert not re.search(r'Ola Party|Infriends|olaparty\.com|com.live.party|HAGO SINGAPORE|PASIR PANJANG',page,re.I)
 (out/'index.html').write_text(page,'utf-8');(out/'.nojekyll').touch()
-standalone_name=('TiLike-本地-修正首页导航间距.html' if '--standalone-navigation' in sys.argv
+standalone_name=('TiLike-本地-Cookie紧凑浮窗.html' if '--standalone-cookie' in sys.argv
+                 else 'TiLike-本地-修正首页导航间距.html' if '--standalone-navigation' in sys.argv
                  else 'TiLike-本地-五个功能模块.html' if '--standalone' in sys.argv else None)
 if standalone_name:
  asset_pattern=re.compile(r'assets/[\w.-]+\.(?:png|svg|ttf)\b')
